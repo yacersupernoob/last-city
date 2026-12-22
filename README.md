@@ -10,7 +10,7 @@ Recover one fuse on each of floors 1 through 3. Return to the ground-floor panel
 
 ## Source snapshot
 
-The src folders mirror the Blackout folders in ServerScriptService, StarterPlayerScripts, and ReplicatedStorage. Config.luau contains the gameplay settings. The place file is authoritative. Refresh these source copies after Studio edits.
+The src folders inside Blackout-source.zip mirror the Blackout folders in ServerScriptService, StarterPlayerScripts, and ReplicatedStorage. Config.luau contains the gameplay settings. The place file is authoritative. Refresh these source copies after Studio edits.
 
 ServerScriptService.Blackout.Completed fires with two lists of user IDs, qualified first and eliminated second. Only Phase 01 is implemented.
 
@@ -21,3 +21,15 @@ Hold Shift or V to sprint for up to eight seconds. Rest to regain stamina. On a 
 Aim with the camera. Press F or controller Y to switch the flashlight on and off. The initial charge lasts 90 seconds of use. Look at a battery on a landing and press E or controller X to take it. Carry up to two cells alongside one fuse. Press Q or controller L1 to insert one cell for up to 30 additional seconds. Excess charge is lost. Press G or controller B to drop your fuse.
 
 The place includes the Gear models in ReplicatedStorage.Blackout. HazardEffects renders the local visual effects from server-controlled hazard state. The server handles injury, stamina, pickups and flashlight charge.
+
+## Searching furniture
+
+Hold E for two seconds to slide out a drawer or swing open a locker or electrical box. Releasing early cancels the search. Completed searches remain open until reset. Four additional cells are hidden on each of floors 1–3, separate from the fuses. Look at a revealed battery and press E again to pick it up. A full pouch leaves the battery for another player. The landing pickups are still available.
+
+The 14-second opening shows the entrance sealing, the blackout, the power panel and the objective screen. The eight-minute timer begins after the opening. Evacuation uses visual warnings without a siren.
+
+## Map polish
+
+Light fixtures, signs, pipes and rooftop equipment have new mounts. The added supports are anchored and have collision disabled. Dropped fuses rest on the deck in separate positions by color. Spare cells sit on the folder in an open drawer or on the shelf in a locker.
+
+For a Studio check, open a drawer and a locker, take a cell, drop and retrieve a fuse, then run both stair routes and inspect the roof. Check that the fixtures clear the camera and that the furniture resets after restarting.
