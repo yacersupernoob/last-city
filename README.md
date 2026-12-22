@@ -33,3 +33,17 @@ The 14-second opening shows the entrance sealing, the blackout, the power panel 
 Light fixtures, signs, pipes and rooftop equipment have new mounts. The added supports are anchored and have collision disabled. Dropped fuses rest on the deck in separate positions by color. Spare cells sit on the folder in an open drawer or on the shelf in a locker.
 
 For a Studio check, open a drawer and a locker, take a cell, drop and retrieve a fuse, then run both stair routes and inspect the roof. Check that the fixtures clear the camera and that the furniture resets after restarting.
+
+## Multiplayer and evacuation
+
+Up to 30 participants start in three rows in reception. The centre aisle stays clear for the camera. Look at a container to focus it and hold the interaction button while within reach. The floor display counts completed searches across the team. Direction arrows indicate the general bearing to stairs, the main panel or extraction. They do not reveal hidden fuse locations.
+
+Use the left and right arrows, D-pad or on-screen controls to change spectator targets. The result screen counts your completed searches, battery pickups and installed fuses. The clock on that screen records remaining time when you finished.
+
+Restoring power raises the roof shutters, activates the landing lights and spins up both rotors. The siren stays off. Thunder follows a brief change in lighting. The flashlight dims as charge runs out. Inserting a cell into a depleted light turns it back on.
+
+## Offline checks
+
+From the tests folder in the source archive, run `npm install` and `npm test` using Node.js. These tests compile the Luau sources and exercise gameplay with simulated Roblox objects and timers. Studio is still needed to check the actual camera, rendering, input, physics, network replication and audio.
+
+For a multiplayer Studio test, have two players start searching the same drawer, cancel one search and finish the other. Check the carrier disconnect drop, then install all three fuses. Verify both roof doors, evacuation with less than 90 seconds left, spectator switching and the final participant lists.
