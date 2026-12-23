@@ -7,3 +7,5 @@ The 12 GLBs in Meshes contain visual geometry at 0.28 metres per stud. Placement
 These are grouped visual exports of the existing place with procedural modeling and detail passes. Objects marked nativeReference are visual stand-ins for Roblox elements such as lights, labels, glass and interactive parts. Retain the original Roblox scripts, collision, pivots, animated parts and effects during integration. Importing these files on top of the original geometry would create duplicate surfaces.
 
 The .blend file and all GLBs were reopened in Blender. The checked-in Roblox place has not been changed by this export.
+
+SourceParts.json maps each export object to the original part names, world positions, sizes and collision flags. Check the GLB hashes and match within the parent path in Placement.json before swapping visuals. Keep native reference groups and collision behavior intact. This map describes a planned replacement only.
