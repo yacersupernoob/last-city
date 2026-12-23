@@ -1,3 +1,19 @@
+# LAST CITY — BLACKOUT · Studio version 8
+
+The current playable version is Roblox place 117445638758926, saved as version 8. The Studio folder contains the updated, installed Blender models exported from the Edit data model. Installed.csv maps 897 mesh placements to 364 Roblox mesh IDs and shared texture 81717286502779. The assets use Supernoob Production permissions.
+
+## Restore the updated place locally
+
+LAST-CITY.rbxl is the pre-import base. Keep the original as a rollback copy. In a copy of that file, replace the following three model roots with the corresponding Studio exports using Insert from File. Remove the old root only after checking the new model has loaded. Keep the spawn point and scripts.
+
+| File | Destination | Model name |
+|---|---|---|
+| Studio/LastCity.rbxm | Workspace | LastCity |
+| Studio/Skyline.rbxm | Workspace | Night skyline |
+| Studio/Gear.rbxm | ReplicatedStorage → Blackout | Gear |
+
+Keep the saved transforms. Check that only one copy of each root exists, then save the copy and press Play. The GLBs are source assets. Importing them again would duplicate the installed meshes.
+
 # LAST CITY — Phase 01 · Blackout
 
 Open LAST-CITY.rbxl in Roblox Studio. This file includes the full map, lighting, scripts, remotes, and spawn configuration. Press Play to start in reception. No plugin or build step is required.

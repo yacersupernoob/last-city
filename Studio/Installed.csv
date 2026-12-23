@@ -1,0 +1,898 @@
+Object,MeshId,TextureId,Parent,X,Y,Z
+LC0002_Structure,93576996354409,81717286502779,Workspace/LastCity/RECEPTION/Structure,0.0,16.35375,0.0
+LC0003_West_staircase,118435996566629,81717286502779,Workspace/LastCity/RECEPTION/West staircase,-51.5,11.05367,0.0
+LC0005_West_column_1,132417798337736,81717286502779,Workspace/LastCity/RECEPTION/West column 1,-31.0,9.5,17.0
+LC0008_Security_shutter,109235429724300,81717286502779,Workspace/LastCity/RECEPTION/Security shutter,0.0,15.5,41.0
+LC0009_East_column_1,132417798337736,81717286502779,Workspace/LastCity/RECEPTION/East column -1,31.0,9.5,-17.0
+LC0011_West_glass_wall,79949927820463,81717286502779,Workspace/LastCity/RECEPTION/West glass wall,-60.0,9.44,0.0
+LC0014_West_meeting_suite,74964749659280,81717286502779,Workspace/LastCity/RECEPTION/West meeting suite,-20.975,8.21,-30.85
+LC0015_East_staircase,80123146316002,81717286502779,Workspace/LastCity/RECEPTION/East staircase,51.5,11.05367,0.0
+LC0017_West_column_1,132417798337736,81717286502779,Workspace/LastCity/RECEPTION/West column -1,-31.0,9.5,-17.0
+LC0019_East_windows_1,84182140425748,81717286502779,Workspace/LastCity/RECEPTION/East windows 1,34.0,9.52,42.0
+LC0021_West_windows_1,83038947851629,81717286502779,Workspace/LastCity/RECEPTION/West windows 1,-34.0,9.52,42.0
+LC0023_Lift_bank,70885772660045,81717286502779,Workspace/LastCity/RECEPTION/Lift bank,0.0,9.5,-38.85
+LC0025_East_windows_1,84182140425748,81717286502779,Workspace/LastCity/RECEPTION/East windows -1,34.0,9.52,-42.0
+LC0027_West_windows_1,83038947851629,81717286502779,Workspace/LastCity/RECEPTION/West windows -1,-34.0,9.52,-42.0
+LC0029_East_column_1,132417798337736,81717286502779,Workspace/LastCity/RECEPTION/East column 1,31.0,9.5,17.0
+LC0031_East_glass_wall,79949927820463,81717286502779,Workspace/LastCity/RECEPTION/East glass wall,60.0,9.44,0.0
+LC0033_West_stair_structure,127967363715353,81717286502779,Workspace/LastCity/RECEPTION/West stair structure,-51.5,10.69513,0.0
+LC0034_Landing_services,127661986160522,81717286502779,Workspace/LastCity/RECEPTION/Landing services,-51.5,9.5,-37.8575
+LC0036_Landing_services,122967797071594,81717286502779,Workspace/LastCity/RECEPTION/Landing services,-51.5,9.5,37.8575
+LC0038_Enclosed_storage_under_stairs,112143037740505,81717286502779,Workspace/LastCity/RECEPTION/Enclosed storage under stairs,-51.5,8.965,-16.1575
+LC0040_East_stair_structure,100218412453668,81717286502779,Workspace/LastCity/RECEPTION/East stair structure,51.5,10.69513,0.0
+LC0041_Landing_services,127661986160522,81717286502779,Workspace/LastCity/RECEPTION/Landing services,51.5,9.5,-37.8575
+LC0043_Landing_services,122967797071594,81717286502779,Workspace/LastCity/RECEPTION/Landing services,51.5,9.5,37.8575
+LC0045_Enclosed_storage_under_stairs,112143037740505,81717286502779,Workspace/LastCity/RECEPTION/Enclosed storage under stairs,51.5,8.965,-16.1575
+LC0048_Structure,82425166908293,81717286502779,Workspace/LastCity/OFFICES/Structure,0.0,46.99125,0.0
+LC0049_West_staircase,140234772087851,81717286502779,Workspace/LastCity/OFFICES/West staircase,-51.5,27.05367,0.0
+LC0051_West_column_1,132417798337736,81717286502779,Workspace/LastCity/OFFICES/West column 1,-31.0,25.5,17.0
+LC0054_East_meeting_suite,80154222662428,81717286502779,Workspace/LastCity/OFFICES/East meeting suite,20.975,24.21,-30.85
+LC0055_Lift_bank,70885772660045,81717286502779,Workspace/LastCity/OFFICES/Lift bank,0.0,25.5,-38.85
+LC0057_East_glass_wall,79949927820463,81717286502779,Workspace/LastCity/OFFICES/East glass wall,60.0,25.44,0.0
+LC0059_Collapsed_floor,133491816059900,81717286502779,Workspace/LastCity/OFFICES/Collapsed floor,-16.0,24.885,35.0
+LC0061_East_staircase,74530125171960,81717286502779,Workspace/LastCity/OFFICES/East staircase,51.5,27.05367,0.0
+LC0063_East_column_1,132417798337736,81717286502779,Workspace/LastCity/OFFICES/East column 1,31.0,25.5,17.0
+LC0065_West_glass_wall,79949927820463,81717286502779,Workspace/LastCity/OFFICES/West glass wall,-60.0,25.44,0.0
+LC0067_West_column_1,132417798337736,81717286502779,Workspace/LastCity/OFFICES/West column -1,-31.0,25.5,-17.0
+LC0069_East_column_1,132417798337736,81717286502779,Workspace/LastCity/OFFICES/East column -1,31.0,25.5,-17.0
+LC0071_East_windows_1,84182140425748,81717286502779,Workspace/LastCity/OFFICES/East windows 1,34.0,25.52,42.0
+LC0074_West_meeting_suite,74964749659280,81717286502779,Workspace/LastCity/OFFICES/West meeting suite,-20.975,24.21,-30.85
+LC0075_West_windows_1,83038947851629,81717286502779,Workspace/LastCity/OFFICES/West windows -1,-34.0,25.52,-42.0
+LC0077_West_windows_1,83038947851629,81717286502779,Workspace/LastCity/OFFICES/West windows 1,-34.0,25.52,42.0
+LC0079_East_windows_1,84182140425748,81717286502779,Workspace/LastCity/OFFICES/East windows -1,34.0,25.52,-42.0
+LC0081_West_stair_structure,127967363715353,81717286502779,Workspace/LastCity/OFFICES/West stair structure,-51.5,26.69513,0.0
+LC0082_Landing_services,127661986160522,81717286502779,Workspace/LastCity/OFFICES/Landing services,-51.5,25.5,-37.8575
+LC0084_Landing_services,122967797071594,81717286502779,Workspace/LastCity/OFFICES/Landing services,-51.5,25.5,37.8575
+LC0086_East_stair_structure,100218412453668,81717286502779,Workspace/LastCity/OFFICES/East stair structure,51.5,26.69513,0.0
+LC0087_Landing_services,127661986160522,81717286502779,Workspace/LastCity/OFFICES/Landing services,51.5,25.5,-37.8575
+LC0089_Landing_services,122967797071594,81717286502779,Workspace/LastCity/OFFICES/Landing services,51.5,25.5,37.8575
+LC0092_Structure,86430423449261,81717286502779,Workspace/LastCity/ARCHIVES/Structure,0.0,48.35375,0.0
+LC0093_West_staircase,117158543003703,81717286502779,Workspace/LastCity/ARCHIVES/West staircase,-51.5,43.05367,0.0
+LC0095_East_staircase,92169198260665,81717286502779,Workspace/LastCity/ARCHIVES/East staircase,51.5,43.05367,0.0
+LC0097_West_windows_1,83038947851629,81717286502779,Workspace/LastCity/ARCHIVES/West windows 1,-34.0,41.52,42.0
+LC0099_West_glass_wall,79949927820463,81717286502779,Workspace/LastCity/ARCHIVES/West glass wall,-60.0,41.44,0.0
+LC0101_Lift_bank,70885772660045,81717286502779,Workspace/LastCity/ARCHIVES/Lift bank,0.0,41.5,-38.85
+LC0104_East_meeting_suite,80154222662428,81717286502779,Workspace/LastCity/ARCHIVES/East meeting suite,20.975,40.21,-30.85
+LC0105_East_windows_1,84182140425748,81717286502779,Workspace/LastCity/ARCHIVES/East windows 1,34.0,41.52,42.0
+LC0107_West_column_1,132417798337736,81717286502779,Workspace/LastCity/ARCHIVES/West column -1,-31.0,41.5,-17.0
+LC0109_East_column_1,132417798337736,81717286502779,Workspace/LastCity/ARCHIVES/East column 1,31.0,41.5,17.0
+LC0111_West_windows_1,83038947851629,81717286502779,Workspace/LastCity/ARCHIVES/West windows -1,-34.0,41.52,-42.0
+LC0113_East_glass_wall,79949927820463,81717286502779,Workspace/LastCity/ARCHIVES/East glass wall,60.0,41.44,0.0
+LC0115_East_column_1,132417798337736,81717286502779,Workspace/LastCity/ARCHIVES/East column -1,31.0,41.5,-17.0
+LC0117_West_column_1,132417798337736,81717286502779,Workspace/LastCity/ARCHIVES/West column 1,-31.0,41.5,17.0
+LC0119_East_windows_1,84182140425748,81717286502779,Workspace/LastCity/ARCHIVES/East windows -1,34.0,41.52,-42.0
+LC0122_West_meeting_suite,74964749659280,81717286502779,Workspace/LastCity/ARCHIVES/West meeting suite,-20.975,40.21,-30.85
+LC0123_West_stair_structure,127967363715353,81717286502779,Workspace/LastCity/ARCHIVES/West stair structure,-51.5,42.69513,0.0
+LC0124_Landing_services,127661986160522,81717286502779,Workspace/LastCity/ARCHIVES/Landing services,-51.5,41.5,-37.8575
+LC0126_Landing_services,122967797071594,81717286502779,Workspace/LastCity/ARCHIVES/Landing services,-51.5,41.5,37.8575
+LC0128_East_stair_structure,100218412453668,81717286502779,Workspace/LastCity/ARCHIVES/East stair structure,51.5,42.69513,0.0
+LC0129_Landing_services,127661986160522,81717286502779,Workspace/LastCity/ARCHIVES/Landing services,51.5,41.5,-37.8575
+LC0131_Landing_services,122967797071594,81717286502779,Workspace/LastCity/ARCHIVES/Landing services,51.5,41.5,37.8575
+LC0134_Structure,84461268155722,81717286502779,Workspace/LastCity/SYSTEMS LAB/Structure,0.0,64.35375,0.0
+LC0135_West_staircase,132208540602566,81717286502779,Workspace/LastCity/SYSTEMS LAB/West staircase,-51.5,59.05367,0.0
+LC0137_East_staircase,115592467785998,81717286502779,Workspace/LastCity/SYSTEMS LAB/East staircase,51.5,59.05367,0.0
+LC0139_West_windows_1,83038947851629,81717286502779,Workspace/LastCity/SYSTEMS LAB/West windows 1,-34.0,57.52,42.0
+LC0141_West_glass_wall,79949927820463,81717286502779,Workspace/LastCity/SYSTEMS LAB/West glass wall,-60.0,57.44,0.0
+LC0143_Lift_bank,70885772660045,81717286502779,Workspace/LastCity/SYSTEMS LAB/Lift bank,0.0,57.5,-38.85
+LC0146_East_meeting_suite,80154222662428,81717286502779,Workspace/LastCity/SYSTEMS LAB/East meeting suite,20.975,56.21,-30.85
+LC0147_East_windows_1,84182140425748,81717286502779,Workspace/LastCity/SYSTEMS LAB/East windows 1,34.0,57.52,42.0
+LC0149_West_column_1,132417798337736,81717286502779,Workspace/LastCity/SYSTEMS LAB/West column -1,-31.0,57.5,-17.0
+LC0151_East_column_1,132417798337736,81717286502779,Workspace/LastCity/SYSTEMS LAB/East column 1,31.0,57.5,17.0
+LC0153_West_windows_1,83038947851629,81717286502779,Workspace/LastCity/SYSTEMS LAB/West windows -1,-34.0,57.52,-42.0
+LC0155_East_glass_wall,79949927820463,81717286502779,Workspace/LastCity/SYSTEMS LAB/East glass wall,60.0,57.44,0.0
+LC0157_East_column_1,132417798337736,81717286502779,Workspace/LastCity/SYSTEMS LAB/East column -1,31.0,57.5,-17.0
+LC0159_West_column_1,132417798337736,81717286502779,Workspace/LastCity/SYSTEMS LAB/West column 1,-31.0,57.5,17.0
+LC0161_East_windows_1,84182140425748,81717286502779,Workspace/LastCity/SYSTEMS LAB/East windows -1,34.0,57.52,-42.0
+LC0164_West_meeting_suite,74964749659280,81717286502779,Workspace/LastCity/SYSTEMS LAB/West meeting suite,-20.975,56.21,-30.85
+LC0165_West_stair_structure,127967363715353,81717286502779,Workspace/LastCity/SYSTEMS LAB/West stair structure,-51.5,58.69514,0.0
+LC0166_Landing_services,127661986160522,81717286502779,Workspace/LastCity/SYSTEMS LAB/Landing services,-51.5,57.5,-37.8575
+LC0168_Landing_services,122967797071594,81717286502779,Workspace/LastCity/SYSTEMS LAB/Landing services,-51.5,57.5,37.8575
+LC0170_East_stair_structure,100218412453668,81717286502779,Workspace/LastCity/SYSTEMS LAB/East stair structure,51.5,58.69514,0.0
+LC0171_Landing_services,127661986160522,81717286502779,Workspace/LastCity/SYSTEMS LAB/Landing services,51.5,57.5,-37.8575
+LC0173_Landing_services,122967797071594,81717286502779,Workspace/LastCity/SYSTEMS LAB/Landing services,51.5,57.5,37.8575
+LC0176_Structure,101283707279529,81717286502779,Workspace/LastCity/ROOF/Structure,0.0,68.0,0.0
+LC0177_West_staircase,92086242052197,81717286502779,Workspace/LastCity/ROOF/West staircase,-51.5,65.5,0.0
+LC0178_West_stair_enclosure,100682767515305,81717286502779,Workspace/LastCity/ROOF/West stair enclosure,-51.53,71.8,-6.0
+LC0180_East_staircase,92086242052197,81717286502779,Workspace/LastCity/ROOF/East staircase,51.5,65.5,0.0
+LC0181_East_stair_enclosure,79141368978738,81717286502779,Workspace/LastCity/ROOF/East stair enclosure,51.53,71.8,-6.0
+LC0183_Writing_desk_01,105750438371986,81717286502779,Workspace/LastCity/Front desk/Writing desk 01,0.0,3.58,-9.0
+LC0184_Workstation_02,77587753391942,81717286502779,Workspace/LastCity/Front desk/Workstation 02,7.04658,6.53314,-8.91477
+LC0186_Switchboard_01,99030856975237,81717286502779,Workspace/LastCity/Front desk/Switchboard 01,21.0,9.0,-9.515
+LC0188_Fluted_reception_counter,126679668876634,81717286502779,Workspace/LastCity/Front desk/Fluted reception counter,0.0,4.2575,-8.27765
+LC0190_Writing_desk_02,81313145677560,81717286502779,Workspace/LastCity/Front desk/Writing desk 02,-25.0,3.58,-33.0
+LC0191_Office_chair_04,93959119836133,81717286502779,Workspace/LastCity/Front desk/Office chair 04,-17.23711,4.15,-29.10802
+LC0192_Waiting_sofa_03,71868872860152,81717286502779,Workspace/LastCity/Front desk/Waiting sofa 03,-26.0,4.025,30.9875
+LC0193_Announcement_display_01,91297126792018,81717286502779,Workspace/LastCity/Front desk/Announcement display 01,0.0,9.24125,-14.0
+LC0195_Waiting_sofa_06,71868872860152,81717286502779,Workspace/LastCity/Front desk/Waiting sofa 06,26.0,4.025,30.9875
+LC0196_Workstation_01,77587753391942,81717286502779,Workspace/LastCity/Front desk/Workstation 01,-6.95342,6.53314,-8.91477
+LC0198_Office_chair_02,98776529895358,81717286502779,Workspace/LastCity/Front desk/Office chair 02,6.43949,4.15,-12.89929
+LC0199_Office_chair_03,75283786093137,81717286502779,Workspace/LastCity/Front desk/Office chair 03,-25.62879,4.15,-28.45608
+LC0200_Waiting_sofa_02,71868872860152,81717286502779,Workspace/LastCity/Front desk/Waiting sofa 02,-26.0,4.025,12.9875
+LC0201_Waiting_sofa_05,71868872860152,81717286502779,Workspace/LastCity/Front desk/Waiting sofa 05,26.0,4.025,12.9875
+LC0202_Office_chair_01,109181538779268,81717286502779,Workspace/LastCity/Front desk/Office chair 01,-7.34507,4.15,-12.88341
+LC0203_Workstation_03,136556704374016,81717286502779,Workspace/LastCity/Front desk/Workstation 03,-24.9967,6.53314,-32.97843
+LC0205_Writing_desk_03,127103660377839,81717286502779,Workspace/LastCity/Front desk/Writing desk 03,-17.0,3.58,-33.0
+LC0206_Workstation_04,104446130887865,81717286502779,Workspace/LastCity/Front desk/Workstation 04,-17.0,6.53314,-33.15246
+LC0208_Waiting_sofa_04,71868872860152,81717286502779,Workspace/LastCity/Front desk/Waiting sofa 04,26.0,4.025,1.9875
+LC0209_Waiting_sofa_01,71868872860152,81717286502779,Workspace/LastCity/Front desk/Waiting sofa 01,-26.0,4.025,1.9875
+LC0210_Dead_palm,71007068089057,81717286502779,Workspace/LastCity/Front desk/Dead palm,-14.86158,5.69422,-9.15688
+LC0211_Queue_barrier,130258490612388,81717286502779,Workspace/LastCity/Front desk/Queue barrier,-12.0,3.51825,4.5
+LC0212_Visitor_table,103493052522505,81717286502779,Workspace/LastCity/Front desk/Visitor table,-26.0,2.92875,7.0
+LC0213_Entry_grate,137426283543564,81717286502779,Workspace/LastCity/Front desk/Entry grate,-4.0,2.06475,36.0
+LC0214_Dead_palm,114977326275604,81717286502779,Workspace/LastCity/Front desk/Dead palm,30.06633,5.44422,-9.07428
+LC0215_Queue_barrier,130258490612388,81717286502779,Workspace/LastCity/Front desk/Queue barrier,12.0,3.51825,4.5
+LC0216_Visitor_table,103493052522505,81717286502779,Workspace/LastCity/Front desk/Visitor table,26.0,2.92875,7.0
+LC0217_Entry_grate,137426283543564,81717286502779,Workspace/LastCity/Front desk/Entry grate,4.0,2.06475,36.0
+LC0218_Directory,107435687045554,81717286502779,Workspace/LastCity/Front desk/Directory,-24.0,7.7425,-11.0
+LC0220_Moving,137474043315905,81717286502779,Workspace/LastCity/Fitout 1/Locker 01/Moving,-27.0,22.0,-36.52
+LC0222_Locker_01,107473691183288,81717286502779,Workspace/LastCity/Fitout 1/Locker 01,-27.0,22.0,-38.0
+LC0223_Workstation_16,95294922729750,81717286502779,Workspace/LastCity/Fitout 1/Workstation 16,23.0,22.53314,25.8731
+LC0225_Writing_desk_21,97477386932699,81717286502779,Workspace/LastCity/Fitout 1/Writing desk 21,28.8525,19.61,0.0
+LC0226_Writing_desk_12,86957140633926,81717286502779,Workspace/LastCity/Fitout 1/Writing desk 12,-23.0,19.598,26.0
+LC0227_Moving,137474043315905,81717286502779,Workspace/LastCity/Fitout 1/Locker 02/Moving,-15.0,22.0,-36.52
+LC0229_Locker_02,107473691183288,81717286502779,Workspace/LastCity/Fitout 1/Locker 02,-15.0,22.0,-38.0
+LC0230_Workstation_05,72468248439128,81717286502779,Workspace/LastCity/Fitout 1/Workstation 05,-13.0,22.53314,13.00034
+LC0232_Writing_desk_26,129146578223690,81717286502779,Workspace/LastCity/Fitout 1/Writing desk 26,23.0,20.051,26.0
+LC0233_Office_chair_18,132564082378528,81717286502779,Workspace/LastCity/Fitout 1/Office chair 18,23.33605,19.57314,5.28022
+LC0234_Drawer_03,79588594631162,81717286502779,Workspace/LastCity/Fitout 1/Drawer 03,-29.0,19.35,-12.8475
+LC0235_Moving,78381687452070,81717286502779,Workspace/LastCity/Fitout 1/Drawer 03/Moving,-29.0,20.25,-12.724
+LC0237_Office_chair_22,130283482239417,81717286502779,Workspace/LastCity/Fitout 1/Office chair 22,13.3285,20.15,30.51234
+LC0238_Drawer_10,79588594631162,81717286502779,Workspace/LastCity/Fitout 1/Drawer 10,29.0,19.35,0.1525
+LC0239_Moving,78381687452070,81717286502779,Workspace/LastCity/Fitout 1/Drawer 10/Moving,29.0,20.25,0.276
+LC0241_Office_chair_13,103682783262545,81717286502779,Workspace/LastCity/Fitout 1/Office chair 13,-16.82524,20.15,-26.71908
+LC0242_Writing_desk_18,97477386932699,81717286502779,Workspace/LastCity/Fitout 1/Writing desk 18,28.8525,19.61,26.0
+LC0243_Workstation_08,73797959741812,81717286502779,Workspace/LastCity/Fitout 1/Workstation 08,-22.95613,22.53314,25.81515
+LC0245_Office_chair_05,136093441462431,81717286502779,Workspace/LastCity/Fitout 1/Office chair 05,-12.29671,20.15,17.41294
+LC0246_Workstation_15,111926926026121,81717286502779,Workspace/LastCity/Fitout 1/Workstation 15,13.0,22.53314,25.9791
+LC0248_Acoustic_divider_01,139241595206828,81717286502779,Workspace/LastCity/Fitout 1/Acoustic divider 01,-19.0,21.0,-15.24575
+LC0249_Privacy_wing_01,120108544382418,81717286502779,Workspace/LastCity/Fitout 1/Privacy wing 01,-18.0,21.0,-13.0
+LC0250_Writing_desk_01,99758951438804,81717286502779,Workspace/LastCity/Fitout 1/Writing desk 01,-13.0,20.051,-13.0
+LC0251_Writing_desk_17,97477386932699,81717286502779,Workspace/LastCity/Fitout 1/Writing desk 17,28.8525,19.61,-13.0
+LC0252_Writing_desk_08,86957140633926,81717286502779,Workspace/LastCity/Fitout 1/Writing desk 08,-23.0,19.598,13.0
+LC0253_Workstation_12,103938910998334,81717286502779,Workspace/LastCity/Fitout 1/Workstation 12,23.06099,22.53314,0.10641
+LC0255_Workstation_01,94361834045311,81717286502779,Workspace/LastCity/Fitout 1/Workstation 01,-12.96544,22.53314,-13.18098
+LC0257_Writing_desk_25,99758951438804,81717286502779,Workspace/LastCity/Fitout 1/Writing desk 25,13.0,20.051,26.0
+LC0258_Privacy_wing_08,120108544382418,81717286502779,Workspace/LastCity/Fitout 1/Privacy wing 08,18.0,21.0,26.0
+LC0259_Acoustic_divider_08,119334527202940,81717286502779,Workspace/LastCity/Fitout 1/Acoustic divider 08,19.0,21.0,23.75425
+LC0260_Writing_desk_15,99758951438804,81717286502779,Workspace/LastCity/Fitout 1/Writing desk 15,13.0,20.051,-13.0
+LC0261_Office_chair_16,75363560842145,81717286502779,Workspace/LastCity/Fitout 1/Office chair 16,23.4004,20.15,-9.16814
+LC0262_Office_chair_01,99432313696454,81717286502779,Workspace/LastCity/Fitout 1/Office chair 01,-13.41862,20.15,-8.76235
+LC0263_Workstation_06,130951301679401,81717286502779,Workspace/LastCity/Fitout 1/Workstation 06,-22.95342,22.53314,13.08523
+LC0265_Writing_desk_02,86957140633926,81717286502779,Workspace/LastCity/Fitout 1/Writing desk 02,-23.0,19.598,-13.0
+LC0266_Privacy_wing_05,120108544382418,81717286502779,Workspace/LastCity/Fitout 1/Privacy wing 05,18.0,21.0,-13.0
+LC0267_Writing_desk_20,129146578223690,81717286502779,Workspace/LastCity/Fitout 1/Writing desk 20,23.0,20.051,0.0
+LC0268_Office_chair_11,79489606849455,81717286502779,Workspace/LastCity/Fitout 1/Office chair 11,-20.73211,20.15,-26.8021
+LC0269_Workstation_02,82082064191304,81717286502779,Workspace/LastCity/Fitout 1/Workstation 02,-22.97476,22.53314,-13.17705
+LC0271_Office_chair_17,121592725971960,81717286502779,Workspace/LastCity/Fitout 1/Office chair 17,12.96805,20.15,3.81575
+LC0272_Drawer_12,79588594631162,81717286502779,Workspace/LastCity/Fitout 1/Drawer 12,29.0,19.35,26.1525
+LC0273_Moving,78381687452070,81717286502779,Workspace/LastCity/Fitout 1/Drawer 12/Moving,29.0,20.25,26.276
+LC0275_Office_chair_08,130663515655297,81717286502779,Workspace/LastCity/Fitout 1/Office chair 08,-22.10084,19.57314,30.98946
+LC0276_Office_chair_06,75473172232473,81717286502779,Workspace/LastCity/Fitout 1/Office chair 06,-22.33734,20.15,17.37249
+LC0277_Writing_desk_24,97477386932699,81717286502779,Workspace/LastCity/Fitout 1/Writing desk 24,28.8525,19.61,13.0
+LC0278_Office_chair_02,124896015732577,81717286502779,Workspace/LastCity/Fitout 1/Office chair 02,-23.36362,20.15,-8.3789
+LC0279_Acoustic_divider_05,90222083533610,81717286502779,Workspace/LastCity/Fitout 1/Acoustic divider 05,19.0,21.0,-15.24575
+LC0280_Writing_desk_03,76453715228566,81717286502779,Workspace/LastCity/Fitout 1/Writing desk 03,-28.8525,19.61,-13.0
+LC0281_Office_chair_21,117193978282268,81717286502779,Workspace/LastCity/Fitout 1/Office chair 21,23.69299,20.15,17.40296
+LC0282_Espresso_machine_01,86120604582743,81717286502779,Workspace/LastCity/Fitout 1/Espresso machine 01,21.66168,22.5,-33.83
+LC0283_Drawer_04,79588594631162,81717286502779,Workspace/LastCity/Fitout 1/Drawer 04,-29.0,19.35,0.1525
+LC0284_Moving,78381687452070,81717286502779,Workspace/LastCity/Fitout 1/Drawer 04/Moving,-29.0,20.25,0.276
+LC0286_Writing_desk_09,76453715228566,81717286502779,Workspace/LastCity/Fitout 1/Writing desk 09,-28.8525,19.61,13.0
+LC0287_Writing_desk_13,76453715228566,81717286502779,Workspace/LastCity/Fitout 1/Writing desk 13,-28.8525,19.61,26.0
+LC0288_Writing_desk_10,102672044619849,81717286502779,Workspace/LastCity/Fitout 1/Writing desk 10,21.0,20.051,-34.0
+LC0289_Drawer_06,79588594631162,81717286502779,Workspace/LastCity/Fitout 1/Drawer 06,-29.0,19.35,26.1525
+LC0290_Moving,78381687452070,81717286502779,Workspace/LastCity/Fitout 1/Drawer 06/Moving,-29.0,20.25,26.276
+LC0292_Office_chair_14,76266234067232,81717286502779,Workspace/LastCity/Fitout 1/Office chair 14,-17.0,20.15,-33.00135
+LC0293_Workstation_14,128234158534560,81717286502779,Workspace/LastCity/Fitout 1/Workstation 14,23.0,22.53314,12.84753
+LC0295_Workstation_09,114738082410877,81717286502779,Workspace/LastCity/Fitout 1/Workstation 09,13.0,22.53314,-13.0209
+LC0297_Acoustic_divider_02,85064985260753,81717286502779,Workspace/LastCity/Fitout 1/Acoustic divider 02,-19.0,21.0,-2.24575
+LC0298_Privacy_wing_02,120108544382418,81717286502779,Workspace/LastCity/Fitout 1/Privacy wing 02,-18.0,21.0,0.0
+LC0299_Writing_desk_04,99758951438804,81717286502779,Workspace/LastCity/Fitout 1/Writing desk 04,-13.0,20.051,0.0
+LC0300_Workstation_11,118298308576872,81717286502779,Workspace/LastCity/Fitout 1/Workstation 11,13.07537,22.53314,0.13138
+LC0302_Writing_desk_14,102442501168286,81717286502779,Workspace/LastCity/Fitout 1/Writing desk 14,-21.0,19.598,-31.0
+LC0303_Writing_desk_23,129146578223690,81717286502779,Workspace/LastCity/Fitout 1/Writing desk 23,23.0,20.051,13.0
+LC0304_Workstation_03,126638688647162,81717286502779,Workspace/LastCity/Fitout 1/Workstation 03,-13.0,22.53314,-0.08456
+LC0306_Workstation_10,137431032257760,81717286502779,Workspace/LastCity/Fitout 1/Workstation 10,23.03216,22.53314,-12.93597
+LC0308_Office_chair_20,84619885698043,81717286502779,Workspace/LastCity/Fitout 1/Office chair 20,13.79605,20.15,18.13388
+LC0309_Office_chair_12,76266234067232,81717286502779,Workspace/LastCity/Fitout 1/Office chair 12,-21.0,20.15,-33.00135
+LC0310_Writing_desk_19,99758951438804,81717286502779,Workspace/LastCity/Fitout 1/Writing desk 19,13.0,20.051,0.0
+LC0311_Acoustic_divider_04,83214360716622,81717286502779,Workspace/LastCity/Fitout 1/Acoustic divider 04,-19.0,21.0,23.75425
+LC0312_Office_chair_03,77180991558787,81717286502779,Workspace/LastCity/Fitout 1/Office chair 03,-12.21756,19.57314,5.03917
+LC0313_Privacy_wing_04,120108544382418,81717286502779,Workspace/LastCity/Fitout 1/Privacy wing 04,-18.0,21.0,26.0
+LC0314_Writing_desk_05,86957140633926,81717286502779,Workspace/LastCity/Fitout 1/Writing desk 05,-23.0,19.598,0.0
+LC0315_Writing_desk_11,114127313946291,81717286502779,Workspace/LastCity/Fitout 1/Writing desk 11,-13.0,19.598,26.0
+LC0316_Workstation_13,92662722755704,81717286502779,Workspace/LastCity/Fitout 1/Workstation 13,13.04658,22.53314,13.08523
+LC0318_Privacy_wing_06,120108544382418,81717286502779,Workspace/LastCity/Fitout 1/Privacy wing 06,18.0,21.0,0.0
+LC0319_Workstation_04,89084388763772,81717286502779,Workspace/LastCity/Fitout 1/Workstation 04,-22.9967,22.53314,0.02157
+LC0321_Acoustic_divider_06,74182289064203,81717286502779,Workspace/LastCity/Fitout 1/Acoustic divider 06,19.0,21.0,-2.24575
+LC0322_Moving,137474043315905,81717286502779,Workspace/LastCity/Fitout 1/Locker 08/Moving,27.0,22.0,-36.52
+LC0324_Locker_08,107473691183288,81717286502779,Workspace/LastCity/Fitout 1/Locker 08,27.0,22.0,-38.0
+LC0325_Writing_desk_22,99758951438804,81717286502779,Workspace/LastCity/Fitout 1/Writing desk 22,13.0,20.051,13.0
+LC0326_Privacy_wing_07,120108544382418,81717286502779,Workspace/LastCity/Fitout 1/Privacy wing 07,18.0,21.0,13.0
+LC0327_Acoustic_divider_07,114298249878607,81717286502779,Workspace/LastCity/Fitout 1/Acoustic divider 07,19.0,21.0,10.75425
+LC0328_Office_chair_04,126537317550412,81717286502779,Workspace/LastCity/Fitout 1/Office chair 04,-23.54635,20.15,4.39275
+LC0329_Workstation_07,99446254393308,81717286502779,Workspace/LastCity/Fitout 1/Workstation 07,-13.0,22.53314,25.84753
+LC0331_Writing_desk_06,76453715228566,81717286502779,Workspace/LastCity/Fitout 1/Writing desk 06,-28.8525,19.61,0.0
+LC0332_Refrigerator_01,121620927150278,81717286502779,Workspace/LastCity/Fitout 1/Refrigerator 01,29.0,22.0,-27.9335
+LC0333_Moving,137474043315905,81717286502779,Workspace/LastCity/Fitout 1/Locker 07/Moving,15.0,22.0,-36.52
+LC0335_Locker_07,107473691183288,81717286502779,Workspace/LastCity/Fitout 1/Locker 07,15.0,22.0,-38.0
+LC0336_Drawer_05,79588594631162,81717286502779,Workspace/LastCity/Fitout 1/Drawer 05,-29.0,19.35,13.1525
+LC0337_Moving,78381687452070,81717286502779,Workspace/LastCity/Fitout 1/Drawer 05/Moving,-29.0,20.25,13.276
+LC0339_Office_chair_09,123878626048078,81717286502779,Workspace/LastCity/Fitout 1/Office chair 09,-24.65493,20.15,-26.18341
+LC0340_Writing_desk_16,129146578223690,81717286502779,Workspace/LastCity/Fitout 1/Writing desk 16,23.0,20.051,-13.0
+LC0341_Drawer_09,79588594631162,81717286502779,Workspace/LastCity/Fitout 1/Drawer 09,29.0,19.35,-12.8475
+LC0342_Moving,78381687452070,81717286502779,Workspace/LastCity/Fitout 1/Drawer 09/Moving,29.0,20.25,-12.724
+LC0344_Office_chair_15,99428728628909,81717286502779,Workspace/LastCity/Fitout 1/Office chair 15,12.80957,20.15,-8.91671
+LC0345_Office_chair_07,135852989514891,81717286502779,Workspace/LastCity/Fitout 1/Office chair 07,-13.4004,20.15,30.23186
+LC0346_Drawer_11,79588594631162,81717286502779,Workspace/LastCity/Fitout 1/Drawer 11,29.0,19.35,13.1525
+LC0347_Moving,78381687452070,81717286502779,Workspace/LastCity/Fitout 1/Drawer 11/Moving,29.0,20.25,13.276
+LC0349_Office_chair_10,125265063380064,81717286502779,Workspace/LastCity/Fitout 1/Office chair 10,-25.0,20.15,-32.90136
+LC0350_Acoustic_divider_03,132246111086535,81717286502779,Workspace/LastCity/Fitout 1/Acoustic divider 03,-19.0,21.0,10.75425
+LC0351_Privacy_wing_03,120108544382418,81717286502779,Workspace/LastCity/Fitout 1/Privacy wing 03,-18.0,21.0,13.0
+LC0352_Writing_desk_07,99758951438804,81717286502779,Workspace/LastCity/Fitout 1/Writing desk 07,-13.0,20.051,13.0
+LC0353_Office_chair_19,133025380739712,81717286502779,Workspace/LastCity/Fitout 1/Office chair 19,22.33734,20.15,30.67249
+LC0354_Conference_whiteboard,100822206244191,81717286502779,Workspace/LastCity/Fitout 1/Conference whiteboard,-21.0,24.0,-41.131
+LC0355_Pantry_vending_machine,107076308701400,81717286502779,Workspace/LastCity/Fitout 1/Pantry vending machine,13.0,22.0,-25.635
+LC0356_Moving,137474043315905,81717286502779,Workspace/LastCity/Fitout 2/Locker 01/Moving,-27.0,38.0,-36.52
+LC0358_Locker_01,107473691183288,81717286502779,Workspace/LastCity/Fitout 2/Locker 01,-27.0,38.0,-38.0
+LC0359_Cabinet_09,104782956254701,81717286502779,Workspace/LastCity/Fitout 2/Cabinet 09,29.0,36.8,-12.8475
+LC0360_Moving,74778230748069,81717286502779,Workspace/LastCity/Fitout 2/Cabinet 09/Moving,29.0,38.66667,-12.724
+LC0362_Records_carton_164,102705178592681,81717286502779,Workspace/LastCity/Fitout 2/Records carton 164,23.0,40.735,13.001
+LC0363_Records_carton_75,136639933100129,81717286502779,Workspace/LastCity/Fitout 2/Records carton 75,-10.55,35.435,26.001
+LC0364_Moving,137474043315905,81717286502779,Workspace/LastCity/Fitout 2/Locker 02/Moving,-15.0,38.0,-36.52
+LC0366_Locker_02,107473691183288,81717286502779,Workspace/LastCity/Fitout 2/Locker 02,-15.0,38.0,-38.0
+LC0367_Records_carton_163,74834249306503,81717286502779,Workspace/LastCity/Fitout 2/Records carton 163,20.55,40.535,13.001
+LC0368_Records_carton_100,96087551767216,81717286502779,Workspace/LastCity/Fitout 2/Records carton 100,10.55,38.185,-12.999
+LC0369_26,82127095921120,81717286502779,Workspace/LastCity/Fitout 2/Archive shelf 23 / 26,23.0,39.21804,26.0
+LC0370_Cabinet_03,104782956254701,81717286502779,Workspace/LastCity/Fitout 2/Cabinet 03,-29.0,36.8,-12.8475
+LC0371_Moving,74778230748069,81717286502779,Workspace/LastCity/Fitout 2/Cabinet 03/Moving,-29.0,38.66667,-12.724
+LC0373_Records_carton_162,101202237219229,81717286502779,Workspace/LastCity/Fitout 2/Records carton 162,25.45,37.985,13.001
+LC0374_Records_carton_76,139003440830611,81717286502779,Workspace/LastCity/Fitout 2/Records carton 76,-15.45,37.985,26.001
+LC0375_Records_carton_161,74834249306503,81717286502779,Workspace/LastCity/Fitout 2/Records carton 161,23.0,37.835,13.001
+LC0376_Records_carton_175,110736660422552,81717286502779,Workspace/LastCity/Fitout 2/Records carton 175,10.55,40.635,26.001
+LC0377_Records_carton_160,86831009047592,81717286502779,Workspace/LastCity/Fitout 2/Records carton 160,20.55,38.235,13.001
+LC0378_Records_carton_77,136639933100129,81717286502779,Workspace/LastCity/Fitout 2/Records carton 77,-13.0,38.135,26.001
+LC0379_13,82127095921120,81717286502779,Workspace/LastCity/Fitout 2/Archive shelf 23 / -13,23.0,39.21804,-13.0
+LC0380_13,82127095921120,81717286502779,Workspace/LastCity/Fitout 2/Archive shelf -13 / -13,-13.0,39.21804,-13.0
+LC0381_Shipping_crate_06,121315366583146,81717286502779,Workspace/LastCity/Fitout 2/Shipping crate 06,24.0,35.6,-31.0
+LC0382_Shipping_crate_05,121315366583146,81717286502779,Workspace/LastCity/Fitout 2/Shipping crate 05,20.0,35.6,-31.0
+LC0383_Records_carton_01,84293653240312,81717286502779,Workspace/LastCity/Fitout 2/Records carton 01,-15.45,35.385,-12.999
+LC0384_Records_carton_159,101202237219229,81717286502779,Workspace/LastCity/Fitout 2/Records carton 159,25.45,35.285,13.001
+LC0385_Records_carton_02,136302899185107,81717286502779,Workspace/LastCity/Fitout 2/Records carton 02,-13.0,35.135,-12.999
+LC0386_Records_carton_78,125571891725120,81717286502779,Workspace/LastCity/Fitout 2/Records carton 78,-10.55,38.185,26.001
+LC0387_Records_carton_03,84293653240312,81717286502779,Workspace/LastCity/Fitout 2/Records carton 03,-10.55,35.385,-12.999
+LC0388_Records_carton_158,81796089923081,81717286502779,Workspace/LastCity/Fitout 2/Records carton 158,23.0,35.385,13.001
+LC0389_Shipping_crate_04,121315366583146,81717286502779,Workspace/LastCity/Fitout 2/Shipping crate 04,16.0,35.6,-31.0
+LC0390_Records_carton_04,91188295689214,81717286502779,Workspace/LastCity/Fitout 2/Records carton 04,-15.45,38.085,-12.999
+LC0391_Cabinet_10,104782956254701,81717286502779,Workspace/LastCity/Fitout 2/Cabinet 10,29.0,36.8,0.1525
+LC0392_Moving,74778230748069,81717286502779,Workspace/LastCity/Fitout 2/Cabinet 10/Moving,29.0,38.66667,0.276
+LC0394_Records_carton_05,129939475131064,81717286502779,Workspace/LastCity/Fitout 2/Records carton 05,-13.0,38.185,-12.999
+LC0395_Records_carton_157,77174100133001,81717286502779,Workspace/LastCity/Fitout 2/Records carton 157,20.55,35.335,13.001
+LC0396_Records_carton_06,80311858489520,81717286502779,Workspace/LastCity/Fitout 2/Records carton 06,-10.55,38.135,-12.999
+LC0397_Records_carton_176,81356213247158,81717286502779,Workspace/LastCity/Fitout 2/Records carton 176,13.0,40.535,26.001
+LC0398_Records_carton_79,81796089923081,81717286502779,Workspace/LastCity/Fitout 2/Records carton 79,-15.45,40.785,26.001
+LC0399_Records_carton_07,104223887042650,81717286502779,Workspace/LastCity/Fitout 2/Records carton 07,-15.45,40.785,-12.999
+LC0400_13,82127095921120,81717286502779,Workspace/LastCity/Fitout 2/Archive shelf 23 / 13,23.0,39.21804,13.0
+LC0401_Records_carton_08,139003440830611,81717286502779,Workspace/LastCity/Fitout 2/Records carton 08,-13.0,40.685,-12.999
+LC0402_Records_carton_120,104454444293576,81717286502779,Workspace/LastCity/Fitout 2/Records carton 120,25.45,43.685,-12.999
+LC0403_Records_carton_09,120950645515762,81717286502779,Workspace/LastCity/Fitout 2/Records carton 09,-10.55,40.985,-12.999
+LC0404_Records_carton_156,79821943828224,81717286502779,Workspace/LastCity/Fitout 2/Records carton 156,15.45,43.385,13.001
+LC0405_Records_carton_192,89276913907620,81717286502779,Workspace/LastCity/Fitout 2/Records carton 192,25.45,43.585,26.001
+LC0406_Records_carton_10,136639933100129,81717286502779,Workspace/LastCity/Fitout 2/Records carton 10,-15.45,43.535,-12.999
+LC0407_Records_carton_80,74834249306503,81717286502779,Workspace/LastCity/Fitout 2/Records carton 80,-13.0,40.535,26.001
+LC0408_Records_carton_11,104223887042650,81717286502779,Workspace/LastCity/Fitout 2/Records carton 11,-13.0,43.485,-12.999
+LC0409_Records_carton_155,83367883045747,81717286502779,Workspace/LastCity/Fitout 2/Records carton 155,13.0,43.285,13.001
+LC0410_Records_carton_12,84293653240312,81717286502779,Workspace/LastCity/Fitout 2/Records carton 12,-10.55,43.485,-12.999
+LC0411_Records_carton_108,120950645515762,81717286502779,Workspace/LastCity/Fitout 2/Records carton 108,15.45,43.685,-12.999
+LC0412_13,82127095921120,81717286502779,Workspace/LastCity/Fitout 2/Archive shelf -23 / -13,-23.0,39.21804,-13.0
+LC0413_Records_carton_154,77174100133001,81717286502779,Workspace/LastCity/Fitout 2/Records carton 154,10.55,43.435,13.001
+LC0414_Records_carton_191,96087551767216,81717286502779,Workspace/LastCity/Fitout 2/Records carton 191,23.0,43.585,26.001
+LC0415_Records_carton_13,101202237219229,81717286502779,Workspace/LastCity/Fitout 2/Records carton 13,-25.45,35.285,-12.999
+LC0416_Records_carton_81,125443250915585,81717286502779,Workspace/LastCity/Fitout 2/Records carton 81,-10.55,40.985,26.001
+LC0417_Records_carton_14,125571891725120,81717286502779,Workspace/LastCity/Fitout 2/Records carton 14,-23.0,35.485,-12.999
+LC0418_Records_carton_119,102262180859920,81717286502779,Workspace/LastCity/Fitout 2/Records carton 119,23.0,43.285,-12.999
+LC0419_Records_carton_15,81796089923081,81717286502779,Workspace/LastCity/Fitout 2/Records carton 15,-20.55,35.385,-12.999
+LC0420_Records_carton_153,125571891725120,81717286502779,Workspace/LastCity/Fitout 2/Records carton 153,15.45,40.885,13.001
+LC0421_Records_carton_180,120950645515762,81717286502779,Workspace/LastCity/Fitout 2/Records carton 180,15.45,43.685,26.001
+LC0422_Records_carton_16,104223887042650,81717286502779,Workspace/LastCity/Fitout 2/Records carton 16,-25.45,38.085,-12.999
+LC0423_Records_carton_152,95662437720592,81717286502779,Workspace/LastCity/Fitout 2/Records carton 152,13.0,40.635,13.001
+LC0424_Records_carton_17,104454444293576,81717286502779,Workspace/LastCity/Fitout 2/Records carton 17,-23.0,38.285,-12.999
+LC0425_Records_carton_82,125571891725120,81717286502779,Workspace/LastCity/Fitout 2/Records carton 82,-15.45,43.585,26.001
+LC0426_Records_carton_18,81356213247158,81717286502779,Workspace/LastCity/Fitout 2/Records carton 18,-20.55,37.835,-12.999
+LC0427_Records_carton_151,79821943828224,81717286502779,Workspace/LastCity/Fitout 2/Records carton 151,10.55,40.685,13.001
+LC0428_Records_carton_190,91188295689214,81717286502779,Workspace/LastCity/Fitout 2/Records carton 190,20.55,43.485,26.001
+LC0429_Records_carton_19,95662437720592,81717286502779,Workspace/LastCity/Fitout 2/Records carton 19,-25.45,40.635,-12.999
+LC0430_Records_carton_101,86831009047592,81717286502779,Workspace/LastCity/Fitout 2/Records carton 101,13.0,38.235,-12.999
+LC0431_Records_carton_20,131702038708750,81717286502779,Workspace/LastCity/Fitout 2/Records carton 20,-23.0,40.585,-12.999
+LC0432_Records_carton_83,96087551767216,81717286502779,Workspace/LastCity/Fitout 2/Records carton 83,-13.0,43.585,26.001
+LC0433_Records_carton_21,101202237219229,81717286502779,Workspace/LastCity/Fitout 2/Records carton 21,-20.55,40.685,-12.999
+LC0434_Records_carton_150,83367883045747,81717286502779,Workspace/LastCity/Fitout 2/Records carton 150,15.45,37.885,13.001
+LC0435_Records_carton_165,110736660422552,81717286502779,Workspace/LastCity/Fitout 2/Records carton 165,25.45,40.635,13.001
+LC0436_Records_carton_22,125443250915585,81717286502779,Workspace/LastCity/Fitout 2/Records carton 22,-25.45,43.685,-12.999
+LC0437_Records_carton_118,95662437720592,81717286502779,Workspace/LastCity/Fitout 2/Records carton 118,20.55,43.335,-12.999
+LC0438_Records_carton_23,79821943828224,81717286502779,Workspace/LastCity/Fitout 2/Records carton 23,-23.0,43.385,-12.999
+LC0439_Records_carton_149,126216454015580,81717286502779,Workspace/LastCity/Fitout 2/Records carton 149,13.0,37.935,13.001
+LC0440_Records_carton_24,95662437720592,81717286502779,Workspace/LastCity/Fitout 2/Records carton 24,-20.55,43.335,-12.999
+LC0441_Records_carton_84,125571891725120,81717286502779,Workspace/LastCity/Fitout 2/Records carton 84,-10.55,43.585,26.001
+LC0442_Cabinet_04,104782956254701,81717286502779,Workspace/LastCity/Fitout 2/Cabinet 04,-29.0,36.8,0.1525
+LC0443_Moving,74778230748069,81717286502779,Workspace/LastCity/Fitout 2/Cabinet 04/Moving,-29.0,38.66667,0.276
+LC0445_Records_carton_148,81356213247158,81717286502779,Workspace/LastCity/Fitout 2/Records carton 148,10.55,37.835,13.001
+LC0446_26,82127095921120,81717286502779,Workspace/LastCity/Fitout 2/Archive shelf 13 / 26,13.0,39.21804,26.0
+LC0447_Records_carton_107,79821943828224,81717286502779,Workspace/LastCity/Fitout 2/Records carton 107,13.0,43.385,-12.999
+LC0448_Records_carton_147,91188295689214,81717286502779,Workspace/LastCity/Fitout 2/Records carton 147,15.45,35.385,13.001
+LC0449_26,82127095921120,81717286502779,Workspace/LastCity/Fitout 2/Archive shelf -23 / 26,-23.0,39.21804,26.0
+LC0450_Records_carton_146,136639933100129,81717286502779,Workspace/LastCity/Fitout 2/Records carton 146,13.0,35.435,13.001
+LC0451_13,82127095921120,81717286502779,Workspace/LastCity/Fitout 2/Archive shelf 13 / -13,13.0,39.21804,-13.0
+LC0452_0,82127095921120,81717286502779,Workspace/LastCity/Fitout 2/Archive shelf -13 / 0,-13.0,39.21804,0.0
+LC0453_Records_carton_145,92546060484271,81717286502779,Workspace/LastCity/Fitout 2/Records carton 145,10.55,35.135,13.001
+LC0454_Records_carton_189,80311858489520,81717286502779,Workspace/LastCity/Fitout 2/Records carton 189,25.45,40.835,26.001
+LC0455_Records_carton_25,92546060484271,81717286502779,Workspace/LastCity/Fitout 2/Records carton 25,-15.45,35.135,0.001
+LC0456_Cabinet_12,72820084956881,81717286502779,Workspace/LastCity/Fitout 2/Cabinet 12,29.0,36.8,26.1525
+LC0457_Moving,114190673768867,81717286502779,Workspace/LastCity/Fitout 2/Cabinet 12/Moving,29.0,38.66667,26.276
+LC0459_Records_carton_26,139003440830611,81717286502779,Workspace/LastCity/Fitout 2/Records carton 26,-13.0,35.285,0.001
+LC0460_Records_carton_179,120950645515762,81717286502779,Workspace/LastCity/Fitout 2/Records carton 179,13.0,43.685,26.001
+LC0461_Records_carton_27,136639933100129,81717286502779,Workspace/LastCity/Fitout 2/Records carton 27,-10.55,35.435,0.001
+LC0462_13,82127095921120,81717286502779,Workspace/LastCity/Fitout 2/Archive shelf 13 / 13,13.0,39.21804,13.0
+LC0463_Records_carton_85,80311858489520,81717286502779,Workspace/LastCity/Fitout 2/Records carton 85,-25.45,35.435,26.001
+LC0464_Records_carton_28,104223887042650,81717286502779,Workspace/LastCity/Fitout 2/Records carton 28,-15.45,38.085,0.001
+LC0465_Records_carton_117,120203947728869,81717286502779,Workspace/LastCity/Fitout 2/Records carton 117,25.45,40.935,-12.999
+LC0466_Records_carton_29,95662437720592,81717286502779,Workspace/LastCity/Fitout 2/Records carton 29,-13.0,37.935,0.001
+LC0467_Records_carton_86,89276913907620,81717286502779,Workspace/LastCity/Fitout 2/Records carton 86,-23.0,35.485,26.001
+LC0468_Records_carton_30,96087551767216,81717286502779,Workspace/LastCity/Fitout 2/Records carton 30,-10.55,38.185,0.001
+LC0469_Records_carton_104,86182649187020,81717286502779,Workspace/LastCity/Fitout 2/Records carton 104,13.0,40.935,-12.999
+LC0470_Records_carton_188,77174100133001,81717286502779,Workspace/LastCity/Fitout 2/Records carton 188,23.0,40.735,26.001
+LC0471_Records_carton_31,102262180859920,81717286502779,Workspace/LastCity/Fitout 2/Records carton 31,-15.45,40.585,0.001
+LC0472_Records_carton_87,102262180859920,81717286502779,Workspace/LastCity/Fitout 2/Records carton 87,-20.55,35.185,26.001
+LC0473_Records_carton_32,95662437720592,81717286502779,Workspace/LastCity/Fitout 2/Records carton 32,-13.0,40.635,0.001
+LC0474_Records_carton_116,136639933100129,81717286502779,Workspace/LastCity/Fitout 2/Records carton 116,23.0,40.835,-12.999
+LC0475_Records_carton_33,129939475131064,81717286502779,Workspace/LastCity/Fitout 2/Records carton 33,-10.55,40.885,0.001
+LC0476_Records_carton_177,125571891725120,81717286502779,Workspace/LastCity/Fitout 2/Records carton 177,15.45,40.885,26.001
+LC0477_Cabinet_11,104782956254701,81717286502779,Workspace/LastCity/Fitout 2/Cabinet 11,29.0,36.8,13.1525
+LC0478_Moving,74778230748069,81717286502779,Workspace/LastCity/Fitout 2/Cabinet 11/Moving,29.0,38.66667,13.276
+LC0480_Records_carton_34,89276913907620,81717286502779,Workspace/LastCity/Fitout 2/Records carton 34,-15.45,43.585,0.001
+LC0481_Records_carton_88,106168026280517,81717286502779,Workspace/LastCity/Fitout 2/Records carton 88,-25.45,38.285,26.001
+LC0482_Records_carton_35,136639933100129,81717286502779,Workspace/LastCity/Fitout 2/Records carton 35,-13.0,43.535,0.001
+LC0483_Records_carton_144,106168026280517,81717286502779,Workspace/LastCity/Fitout 2/Records carton 144,25.45,43.685,0.001
+LC0484_Records_carton_36,90629205379277,81717286502779,Workspace/LastCity/Fitout 2/Records carton 36,-10.55,43.535,0.001
+LC0485_Records_carton_115,131513462413136,81717286502779,Workspace/LastCity/Fitout 2/Records carton 115,20.55,40.635,-12.999
+LC0486_0,82127095921120,81717286502779,Workspace/LastCity/Fitout 2/Archive shelf -23 / 0,-23.0,39.21804,0.0
+LC0487_Records_carton_187,86182649187020,81717286502779,Workspace/LastCity/Fitout 2/Records carton 187,20.55,40.935,26.001
+LC0488_Records_carton_143,80311858489520,81717286502779,Workspace/LastCity/Fitout 2/Records carton 143,23.0,43.535,0.001
+LC0489_Records_carton_37,81796089923081,81717286502779,Workspace/LastCity/Fitout 2/Records carton 37,-25.45,35.385,0.001
+LC0490_Records_carton_89,83367883045747,81717286502779,Workspace/LastCity/Fitout 2/Records carton 89,-23.0,37.885,26.001
+LC0491_Records_carton_38,79821943828224,81717286502779,Workspace/LastCity/Fitout 2/Records carton 38,-23.0,35.285,0.001
+LC0492_Records_carton_142,86182649187020,81717286502779,Workspace/LastCity/Fitout 2/Records carton 142,20.55,43.635,0.001
+LC0493_Records_carton_39,81796089923081,81717286502779,Workspace/LastCity/Fitout 2/Records carton 39,-20.55,35.385,0.001
+LC0494_Records_carton_169,91188295689214,81717286502779,Workspace/LastCity/Fitout 2/Records carton 169,10.55,35.385,26.001
+LC0495_Records_carton_174,113736094063516,81717286502779,Workspace/LastCity/Fitout 2/Records carton 174,15.45,38.135,26.001
+LC0496_Records_carton_40,102705178592681,81717286502779,Workspace/LastCity/Fitout 2/Records carton 40,-25.45,38.035,0.001
+LC0497_Records_carton_141,74834249306503,81717286502779,Workspace/LastCity/Fitout 2/Records carton 141,25.45,40.535,0.001
+LC0498_Records_carton_41,122155725406832,81717286502779,Workspace/LastCity/Fitout 2/Records carton 41,-23.0,37.885,0.001
+LC0499_Records_carton_90,83367883045747,81717286502779,Workspace/LastCity/Fitout 2/Records carton 90,-20.55,37.885,26.001
+LC0500_Records_carton_42,86182649187020,81717286502779,Workspace/LastCity/Fitout 2/Records carton 42,-20.55,38.235,0.001
+LC0501_Records_carton_140,122155725406832,81717286502779,Workspace/LastCity/Fitout 2/Records carton 140,23.0,40.585,0.001
+LC0502_Records_carton_186,91188295689214,81717286502779,Workspace/LastCity/Fitout 2/Records carton 186,25.45,38.085,26.001
+LC0503_Records_carton_43,120203947728869,81717286502779,Workspace/LastCity/Fitout 2/Records carton 43,-25.45,40.935,0.001
+LC0504_Records_carton_97,81356213247158,81717286502779,Workspace/LastCity/Fitout 2/Records carton 97,10.55,35.135,-12.999
+LC0505_Records_carton_44,136639933100129,81717286502779,Workspace/LastCity/Fitout 2/Records carton 44,-23.0,40.835,0.001
+LC0506_Records_carton_139,79821943828224,81717286502779,Workspace/LastCity/Fitout 2/Records carton 139,20.55,40.685,0.001
+LC0507_Records_carton_45,125571891725120,81717286502779,Workspace/LastCity/Fitout 2/Records carton 45,-20.55,40.885,0.001
+LC0508_Records_carton_178,95662437720592,81717286502779,Workspace/LastCity/Fitout 2/Records carton 178,10.55,43.335,26.001
+LC0509_Records_carton_91,90629205379277,81717286502779,Workspace/LastCity/Fitout 2/Records carton 91,-25.45,40.835,26.001
+LC0510_Records_carton_46,102262180859920,81717286502779,Workspace/LastCity/Fitout 2/Records carton 46,-25.45,43.285,0.001
+LC0511_Records_carton_138,131702038708750,81717286502779,Workspace/LastCity/Fitout 2/Records carton 138,25.45,37.885,0.001
+LC0512_Records_carton_47,95527058709117,81717286502779,Workspace/LastCity/Fitout 2/Records carton 47,-23.0,43.435,0.001
+LC0513_Records_carton_114,106168026280517,81717286502779,Workspace/LastCity/Fitout 2/Records carton 114,25.45,38.285,-12.999
+LC0514_Records_carton_48,126216454015580,81717286502779,Workspace/LastCity/Fitout 2/Records carton 48,-20.55,43.335,0.001
+LC0515_Records_carton_137,104454444293576,81717286502779,Workspace/LastCity/Fitout 2/Records carton 137,23.0,38.285,0.001
+LC0516_Cabinet_05,104782956254701,81717286502779,Workspace/LastCity/Fitout 2/Cabinet 05,-29.0,36.8,13.1525
+LC0517_Moving,74778230748069,81717286502779,Workspace/LastCity/Fitout 2/Cabinet 05/Moving,-29.0,38.66667,13.276
+LC0519_Records_carton_92,131702038708750,81717286502779,Workspace/LastCity/Fitout 2/Records carton 92,-23.0,40.585,26.001
+LC0520_Records_carton_136,104223887042650,81717286502779,Workspace/LastCity/Fitout 2/Records carton 136,20.55,38.085,0.001
+LC0521_Records_carton_170,89276913907620,81717286502779,Workspace/LastCity/Fitout 2/Records carton 170,13.0,35.485,26.001
+LC0522_Records_carton_106,129939475131064,81717286502779,Workspace/LastCity/Fitout 2/Records carton 106,10.55,43.585,-12.999
+LC0523_Records_carton_135,96087551767216,81717286502779,Workspace/LastCity/Fitout 2/Records carton 135,25.45,35.485,0.001
+LC0524_Records_carton_93,77174100133001,81717286502779,Workspace/LastCity/Fitout 2/Records carton 93,-20.55,40.735,26.001
+LC0525_Records_carton_134,80311858489520,81717286502779,Workspace/LastCity/Fitout 2/Records carton 134,23.0,35.435,0.001
+LC0526_13,82127095921120,81717286502779,Workspace/LastCity/Fitout 2/Archive shelf -13 / 13,-13.0,39.21804,13.0
+LC0527_Records_carton_185,107852731031361,81717286502779,Workspace/LastCity/Fitout 2/Records carton 185,23.0,38.035,26.001
+LC0528_Records_carton_113,86831009047592,81717286502779,Workspace/LastCity/Fitout 2/Records carton 113,23.0,38.235,-12.999
+LC0529_Records_carton_49,96087551767216,81717286502779,Workspace/LastCity/Fitout 2/Records carton 49,-15.45,35.485,13.001
+LC0530_Records_carton_133,122155725406832,81717286502779,Workspace/LastCity/Fitout 2/Records carton 133,20.55,35.185,0.001
+LC0531_Records_carton_50,102262180859920,81717286502779,Workspace/LastCity/Fitout 2/Records carton 50,-13.0,35.185,13.001
+LC0532_Records_carton_167,95662437720592,81717286502779,Workspace/LastCity/Fitout 2/Records carton 167,23.0,43.335,13.001
+LC0533_Records_carton_51,83367883045747,81717286502779,Workspace/LastCity/Fitout 2/Records carton 51,-10.55,35.185,13.001
+LC0534_Records_carton_171,101202237219229,81717286502779,Workspace/LastCity/Fitout 2/Records carton 171,15.45,35.285,26.001
+LC0535_Records_carton_184,83367883045747,81717286502779,Workspace/LastCity/Fitout 2/Records carton 184,20.55,37.885,26.001
+LC0536_Records_carton_52,136639933100129,81717286502779,Workspace/LastCity/Fitout 2/Records carton 52,-15.45,38.135,13.001
+LC0537_0,82127095921120,81717286502779,Workspace/LastCity/Fitout 2/Archive shelf 23 / 0,23.0,39.21804,0.0
+LC0538_Records_carton_53,92546060484271,81717286502779,Workspace/LastCity/Fitout 2/Records carton 53,-13.0,37.835,13.001
+LC0539_Records_carton_94,95662437720592,81717286502779,Workspace/LastCity/Fitout 2/Records carton 94,-25.45,43.335,26.001
+LC0540_Records_carton_54,113736094063516,81717286502779,Workspace/LastCity/Fitout 2/Records carton 54,-10.55,38.135,13.001
+LC0541_Records_carton_132,89276913907620,81717286502779,Workspace/LastCity/Fitout 2/Records carton 132,15.45,43.585,0.001
+LC0542_Records_carton_98,89276913907620,81717286502779,Workspace/LastCity/Fitout 2/Records carton 98,13.0,35.485,-12.999
+LC0543_Records_carton_55,110736660422552,81717286502779,Workspace/LastCity/Fitout 2/Records carton 55,-15.45,40.635,13.001
+LC0544_Records_carton_131,90629205379277,81717286502779,Workspace/LastCity/Fitout 2/Records carton 131,13.0,43.535,0.001
+LC0545_Records_carton_56,89276913907620,81717286502779,Workspace/LastCity/Fitout 2/Records carton 56,-13.0,40.885,13.001
+LC0546_Records_carton_95,129939475131064,81717286502779,Workspace/LastCity/Fitout 2/Records carton 95,-23.0,43.585,26.001
+LC0547_Records_carton_57,81796089923081,81717286502779,Workspace/LastCity/Fitout 2/Records carton 57,-10.55,40.785,13.001
+LC0548_Records_carton_130,74834249306503,81717286502779,Workspace/LastCity/Fitout 2/Records carton 130,10.55,43.235,0.001
+LC0549_Records_carton_112,122155725406832,81717286502779,Workspace/LastCity/Fitout 2/Records carton 112,20.55,37.885,-12.999
+LC0550_Records_carton_58,110736660422552,81717286502779,Workspace/LastCity/Fitout 2/Records carton 58,-15.45,43.335,13.001
+LC0551_Records_carton_96,86182649187020,81717286502779,Workspace/LastCity/Fitout 2/Records carton 96,-20.55,43.635,26.001
+LC0552_Records_carton_59,81796089923081,81717286502779,Workspace/LastCity/Fitout 2/Records carton 59,-13.0,43.485,13.001
+LC0553_Records_carton_129,86182649187020,81717286502779,Workspace/LastCity/Fitout 2/Records carton 129,15.45,40.935,0.001
+LC0554_Records_carton_60,86831009047592,81717286502779,Workspace/LastCity/Fitout 2/Records carton 60,-10.55,43.635,13.001
+LC0555_Records_carton_102,113736094063516,81717286502779,Workspace/LastCity/Fitout 2/Records carton 102,15.45,38.135,-12.999
+LC0556_13,82127095921120,81717286502779,Workspace/LastCity/Fitout 2/Archive shelf -23 / 13,-23.0,39.21804,13.0
+LC0557_Records_carton_183,113736094063516,81717286502779,Workspace/LastCity/Fitout 2/Records carton 183,25.45,35.435,26.001
+LC0558_Records_carton_128,106168026280517,81717286502779,Workspace/LastCity/Fitout 2/Records carton 128,13.0,40.985,0.001
+LC0559_Records_carton_61,79821943828224,81717286502779,Workspace/LastCity/Fitout 2/Records carton 61,-25.45,35.285,13.001
+LC0560_Shipping_crate_01,121315366583146,81717286502779,Workspace/LastCity/Fitout 2/Shipping crate 01,-16.0,35.6,-31.0
+LC0561_Records_carton_62,86182649187020,81717286502779,Workspace/LastCity/Fitout 2/Records carton 62,-23.0,35.535,13.001
+LC0562_Records_carton_127,120203947728869,81717286502779,Workspace/LastCity/Fitout 2/Records carton 127,10.55,40.935,0.001
+LC0563_Records_carton_63,95527058709117,81717286502779,Workspace/LastCity/Fitout 2/Records carton 63,-20.55,35.335,13.001
+LC0564_Records_carton_168,120950645515762,81717286502779,Workspace/LastCity/Fitout 2/Records carton 168,25.45,43.685,13.001
+LC0565_Records_carton_182,136639933100129,81717286502779,Workspace/LastCity/Fitout 2/Records carton 182,23.0,35.435,26.001
+LC0566_Records_carton_64,104223887042650,81717286502779,Workspace/LastCity/Fitout 2/Records carton 64,-25.45,38.085,13.001
+LC0567_Shipping_crate_02,121315366583146,81717286502779,Workspace/LastCity/Fitout 2/Shipping crate 02,-20.0,35.6,-31.0
+LC0568_Records_carton_65,101202237219229,81717286502779,Workspace/LastCity/Fitout 2/Records carton 65,-23.0,37.985,13.001
+LC0569_Records_carton_126,113736094063516,81717286502779,Workspace/LastCity/Fitout 2/Records carton 126,15.45,38.135,0.001
+LC0570_Records_carton_66,86831009047592,81717286502779,Workspace/LastCity/Fitout 2/Records carton 66,-20.55,38.235,13.001
+LC0571_Shipping_crate_03,121315366583146,81717286502779,Workspace/LastCity/Fitout 2/Shipping crate 03,-24.0,35.6,-31.0
+LC0572_Records_carton_125,113736094063516,81717286502779,Workspace/LastCity/Fitout 2/Records carton 125,13.0,38.135,0.001
+LC0573_Records_carton_67,125571891725120,81717286502779,Workspace/LastCity/Fitout 2/Records carton 67,-25.45,40.885,13.001
+LC0574_Moving,137474043315905,81717286502779,Workspace/LastCity/Fitout 2/Locker 07/Moving,15.0,38.0,-36.52
+LC0576_Locker_07,107473691183288,81717286502779,Workspace/LastCity/Fitout 2/Locker 07,15.0,38.0,-38.0
+LC0577_Records_carton_68,89276913907620,81717286502779,Workspace/LastCity/Fitout 2/Records carton 68,-23.0,40.885,13.001
+LC0578_Records_carton_124,106168026280517,81717286502779,Workspace/LastCity/Fitout 2/Records carton 124,10.55,38.285,0.001
+LC0579_Records_carton_69,136639933100129,81717286502779,Workspace/LastCity/Fitout 2/Records carton 69,-20.55,40.835,13.001
+LC0580_Records_carton_172,95527058709117,81717286502779,Workspace/LastCity/Fitout 2/Records carton 172,10.55,38.035,26.001
+LC0581_Records_carton_181,96087551767216,81717286502779,Workspace/LastCity/Fitout 2/Records carton 181,20.55,35.485,26.001
+LC0582_Records_carton_70,95662437720592,81717286502779,Workspace/LastCity/Fitout 2/Records carton 70,-25.45,43.335,13.001
+LC0583_Records_carton_99,90629205379277,81717286502779,Workspace/LastCity/Fitout 2/Records carton 99,15.45,35.435,-12.999
+LC0584_Records_carton_71,91188295689214,81717286502779,Workspace/LastCity/Fitout 2/Records carton 71,-23.0,43.485,13.001
+LC0585_Records_carton_123,102262180859920,81717286502779,Workspace/LastCity/Fitout 2/Records carton 123,15.45,35.185,0.001
+LC0586_Records_carton_72,139003440830611,81717286502779,Workspace/LastCity/Fitout 2/Records carton 72,-20.55,43.385,13.001
+LC0587_Records_carton_111,102705178592681,81717286502779,Workspace/LastCity/Fitout 2/Records carton 111,25.45,35.335,-12.999
+LC0588_Cabinet_06,104782956254701,81717286502779,Workspace/LastCity/Fitout 2/Cabinet 06,-29.0,36.8,26.1525
+LC0589_Moving,74778230748069,81717286502779,Workspace/LastCity/Fitout 2/Cabinet 06/Moving,-29.0,38.66667,26.276
+LC0591_Records_carton_122,126216454015580,81717286502779,Workspace/LastCity/Fitout 2/Records carton 122,13.0,35.235,0.001
+LC0592_Records_carton_103,129939475131064,81717286502779,Workspace/LastCity/Fitout 2/Records carton 103,10.55,40.885,-12.999
+LC0593_Records_carton_121,136302899185107,81717286502779,Workspace/LastCity/Fitout 2/Records carton 121,10.55,35.135,0.001
+LC0594_Moving,137474043315905,81717286502779,Workspace/LastCity/Fitout 2/Locker 08/Moving,27.0,38.0,-36.52
+LC0596_Locker_08,107473691183288,81717286502779,Workspace/LastCity/Fitout 2/Locker 08,27.0,38.0,-38.0
+LC0597_Records_carton_173,74834249306503,81717286502779,Workspace/LastCity/Fitout 2/Records carton 173,13.0,37.835,26.001
+LC0598_0,82127095921120,81717286502779,Workspace/LastCity/Fitout 2/Archive shelf 13 / 0,13.0,39.21804,0.0
+LC0599_Records_carton_110,120203947728869,81717286502779,Workspace/LastCity/Fitout 2/Records carton 110,23.0,35.535,-12.999
+LC0600_26,82127095921120,81717286502779,Workspace/LastCity/Fitout 2/Archive shelf -13 / 26,-13.0,39.21804,26.0
+LC0601_Records_carton_166,92546060484271,81717286502779,Workspace/LastCity/Fitout 2/Records carton 166,20.55,43.235,13.001
+LC0602_Records_carton_105,77174100133001,81717286502779,Workspace/LastCity/Fitout 2/Records carton 105,15.45,40.735,-12.999
+LC0603_Records_carton_73,74834249306503,81717286502779,Workspace/LastCity/Fitout 2/Records carton 73,-15.45,35.135,26.001
+LC0604_Records_carton_109,104223887042650,81717286502779,Workspace/LastCity/Fitout 2/Records carton 109,20.55,35.385,-12.999
+LC0605_Records_carton_74,113736094063516,81717286502779,Workspace/LastCity/Fitout 2/Records carton 74,-13.0,35.435,26.001
+LC0606_Overloaded_records_trolley,139593716247215,81717286502779,Workspace/LastCity/Fitout 2/Overloaded records trolley,-18.0,36.08146,32.0
+LC0607_Overloaded_records_trolley,139593716247215,81717286502779,Workspace/LastCity/Fitout 2/Overloaded records trolley,18.0,36.08146,32.0
+LC0608_Moving,117289097420566,81717286502779,Workspace/LastCity/Fitout 3/Electrical box 01/Moving,-27.0,52.0,-36.52
+LC0610_Electrical_box_01,78996338200924,81717286502779,Workspace/LastCity/Fitout 3/Electrical box 01,-27.0,52.0,-38.0
+LC0611_Shipping_crate_06,121315366583146,81717286502779,Workspace/LastCity/Fitout 3/Shipping crate 06,24.0,51.6,-31.0
+LC0612_Shipping_crate_05,121315366583146,81717286502779,Workspace/LastCity/Fitout 3/Shipping crate 05,20.0,51.6,-31.0
+LC0613_Shipping_crate_04,121315366583146,81717286502779,Workspace/LastCity/Fitout 3/Shipping crate 04,16.0,51.6,-31.0
+LC0614_Moving,117289097420566,81717286502779,Workspace/LastCity/Fitout 3/Electrical box 02/Moving,-15.0,52.0,-36.52
+LC0616_Electrical_box_02,78996338200924,81717286502779,Workspace/LastCity/Fitout 3/Electrical box 02,-15.0,52.0,-38.0
+LC0617_Office_chair_07,79087247349022,81717286502779,Workspace/LastCity/Fitout 3/Office chair 07,12.84667,51.57314,17.61029
+LC0618_Office_chair_12,135282110331724,81717286502779,Workspace/LastCity/Fitout 3/Office chair 12,22.18808,52.15,30.56223
+LC0619_Workstation_02,73797959741812,81717286502779,Workspace/LastCity/Fitout 3/Workstation 02,18.04387,54.53314,-13.18485
+LC0621_Moving,117289097420566,81717286502779,Workspace/LastCity/Fitout 3/Electrical box 03/Moving,-29.0,52.0,-11.52
+LC0623_Electrical_box_03,78996338200924,81717286502779,Workspace/LastCity/Fitout 3/Electrical box 03,-29.0,52.0,-13.0
+LC0624_Moving,117289097420566,81717286502779,Workspace/LastCity/Fitout 3/Electrical box 05/Moving,-29.0,52.0,14.48
+LC0626_Electrical_box_05,78996338200924,81717286502779,Workspace/LastCity/Fitout 3/Electrical box 05,-29.0,52.0,13.0
+LC0627_Workstation_04,118298308576872,81717286502779,Workspace/LastCity/Fitout 3/Workstation 04,12.07537,54.53314,0.13138
+LC0629_Moving,117289097420566,81717286502779,Workspace/LastCity/Fitout 3/Electrical box 08/Moving,27.0,52.0,-36.52
+LC0631_Electrical_box_08,78996338200924,81717286502779,Workspace/LastCity/Fitout 3/Electrical box 08,27.0,52.0,-38.0
+LC0632_Network_cabinet_01,136786460476056,81717286502779,Workspace/LastCity/Fitout 3/Network cabinet 01,-11.0,57.0,-12.85666
+LC0634_Office_chair_01,84565093304660,81717286502779,Workspace/LastCity/Fitout 3/Office chair 01,11.90429,52.15,-9.05325
+LC0635_Workstation_12,104207733321990,81717286502779,Workspace/LastCity/Fitout 3/Workstation 12,23.0,54.53314,25.83915
+LC0637_Workstation_07,104207733321990,81717286502779,Workspace/LastCity/Fitout 3/Workstation 07,12.0,54.53314,12.83915
+LC0639_Network_cabinet_04,136786460476056,81717286502779,Workspace/LastCity/Fitout 3/Network cabinet 04,-23.0,57.0,-12.85666
+LC0641_Office_chair_11,117181173306631,81717286502779,Workspace/LastCity/Fitout 3/Office chair 11,18.61548,52.15,29.93483
+LC0642_Network_cabinet_11,136786460476056,81717286502779,Workspace/LastCity/Fitout 3/Network cabinet 11,-19.0,57.0,13.14334
+LC0644_Writing_desk_02,113657542880051,81717286502779,Workspace/LastCity/Fitout 3/Writing desk 02,17.0,51.598,0.0
+LC0645_Network_cabinet_12,136786460476056,81717286502779,Workspace/LastCity/Fitout 3/Network cabinet 12,-23.0,57.0,13.14334
+LC0647_Writing_desk_03,113657542880051,81717286502779,Workspace/LastCity/Fitout 3/Writing desk 03,17.0,51.598,13.0
+LC0648_Network_cabinet_06,136786460476056,81717286502779,Workspace/LastCity/Fitout 3/Network cabinet 06,-15.0,57.0,0.14333
+LC0650_Workstation_11,110924334700502,81717286502779,Workspace/LastCity/Fitout 3/Workstation 11,18.01773,54.53314,26.04281
+LC0652_Network_cabinet_13,136786460476056,81717286502779,Workspace/LastCity/Fitout 3/Network cabinet 13,-11.0,57.0,26.14334
+LC0654_Moving,117289097420566,81717286502779,Workspace/LastCity/Fitout 3/Electrical box 07/Moving,15.0,52.0,-36.52
+LC0656_Electrical_box_07,78996338200924,81717286502779,Workspace/LastCity/Fitout 3/Electrical box 07,15.0,52.0,-38.0
+LC0657_Office_chair_10,137143010554923,81717286502779,Workspace/LastCity/Fitout 3/Office chair 10,11.26662,52.15,30.14362
+LC0658_Moving,117289097420566,81717286502779,Workspace/LastCity/Fitout 3/Electrical box 11/Moving,29.0,52.0,14.48
+LC0660_Electrical_box_11,78996338200924,81717286502779,Workspace/LastCity/Fitout 3/Electrical box 11,29.0,52.0,13.0
+LC0661_Moving,117289097420566,81717286502779,Workspace/LastCity/Fitout 3/Electrical box 10/Moving,29.0,52.0,1.48
+LC0663_Electrical_box_10,78996338200924,81717286502779,Workspace/LastCity/Fitout 3/Electrical box 10,29.0,52.0,0.0
+LC0664_Office_chair_06,94841528706209,81717286502779,Workspace/LastCity/Fitout 3/Office chair 06,23.50674,51.57314,5.17689
+LC0665_Shipping_crate_03,121315366583146,81717286502779,Workspace/LastCity/Fitout 3/Shipping crate 03,-24.0,51.6,-26.0
+LC0666_Network_cabinet_02,136786460476056,81717286502779,Workspace/LastCity/Fitout 3/Network cabinet 02,-15.0,57.0,-12.85666
+LC0668_Office_chair_03,108931622471307,81717286502779,Workspace/LastCity/Fitout 3/Office chair 03,22.398,52.15,-8.87404
+LC0669_Workstation_10,138662585872789,81717286502779,Workspace/LastCity/Fitout 3/Workstation 10,12.0,54.53314,25.84332
+LC0671_Workstation_01,73797959741812,81717286502779,Workspace/LastCity/Fitout 3/Workstation 01,12.04387,54.53314,-13.18485
+LC0673_Shipping_crate_02,121315366583146,81717286502779,Workspace/LastCity/Fitout 3/Shipping crate 02,-20.0,51.6,-26.0
+LC0674_Shipping_crate_01,121315366583146,81717286502779,Workspace/LastCity/Fitout 3/Shipping crate 01,-16.0,51.6,-26.0
+LC0675_Writing_desk_04,113657542880051,81717286502779,Workspace/LastCity/Fitout 3/Writing desk 04,17.0,51.598,26.0
+LC0676_Workstation_06,74636619467411,81717286502779,Workspace/LastCity/Fitout 3/Workstation 06,23.08094,54.53314,-0.1998
+LC0678_Network_cabinet_09,136786460476056,81717286502779,Workspace/LastCity/Fitout 3/Network cabinet 09,-11.0,57.0,13.14334
+LC0680_Writing_desk_01,127146865803583,81717286502779,Workspace/LastCity/Fitout 3/Writing desk 01,17.0,52.051,-13.0
+LC0681_Moving,117289097420566,81717286502779,Workspace/LastCity/Fitout 3/Electrical box 12/Moving,29.0,52.0,27.48
+LC0683_Electrical_box_12,78996338200924,81717286502779,Workspace/LastCity/Fitout 3/Electrical box 12,29.0,52.0,26.0
+LC0684_Moving,117289097420566,81717286502779,Workspace/LastCity/Fitout 3/Electrical box 04/Moving,-29.0,52.0,1.48
+LC0686_Electrical_box_04,78996338200924,81717286502779,Workspace/LastCity/Fitout 3/Electrical box 04,-29.0,52.0,0.0
+LC0687_Office_chair_09,122718726633116,81717286502779,Workspace/LastCity/Fitout 3/Office chair 09,22.37121,52.15,17.84392
+LC0688_Office_chair_05,120556428062503,81717286502779,Workspace/LastCity/Fitout 3/Office chair 05,17.87255,52.15,4.56289
+LC0689_Workstation_03,103150260971798,81717286502779,Workspace/LastCity/Fitout 3/Workstation 03,23.0,54.53314,-13.1482
+LC0691_Network_cabinet_15,136786460476056,81717286502779,Workspace/LastCity/Fitout 3/Network cabinet 15,-19.0,57.0,26.14334
+LC0693_Network_cabinet_05,136786460476056,81717286502779,Workspace/LastCity/Fitout 3/Network cabinet 05,-11.0,57.0,0.14333
+LC0695_Network_cabinet_16,136786460476056,81717286502779,Workspace/LastCity/Fitout 3/Network cabinet 16,-23.0,57.0,26.14334
+LC0697_Workstation_09,109006620385719,81717286502779,Workspace/LastCity/Fitout 3/Workstation 09,23.0,54.53314,12.9791
+LC0699_Network_cabinet_03,136786460476056,81717286502779,Workspace/LastCity/Fitout 3/Network cabinet 03,-19.0,57.0,-12.85666
+LC0701_Office_chair_02,73328251698017,81717286502779,Workspace/LastCity/Fitout 3/Office chair 02,18.77052,52.15,-8.10741
+LC0702_Moving,117289097420566,81717286502779,Workspace/LastCity/Fitout 3/Electrical box 06/Moving,-29.0,52.0,27.48
+LC0704_Electrical_box_06,78996338200924,81717286502779,Workspace/LastCity/Fitout 3/Electrical box 06,-29.0,52.0,26.0
+LC0705_Office_chair_08,89683332387899,81717286502779,Workspace/LastCity/Fitout 3/Office chair 08,17.46797,52.15,16.88502
+LC0706_Workstation_05,82082064191304,81717286502779,Workspace/LastCity/Fitout 3/Workstation 05,18.02524,54.53314,-0.17706
+LC0708_Network_cabinet_08,136786460476056,81717286502779,Workspace/LastCity/Fitout 3/Network cabinet 08,-23.0,57.0,0.14333
+LC0710_Moving,117289097420566,81717286502779,Workspace/LastCity/Fitout 3/Electrical box 09/Moving,29.0,52.0,-11.52
+LC0712_Electrical_box_09,78996338200924,81717286502779,Workspace/LastCity/Fitout 3/Electrical box 09,29.0,52.0,-13.0
+LC0713_Office_chair_04,78243927189803,81717286502779,Workspace/LastCity/Fitout 3/Office chair 04,12.36414,51.57314,4.24872
+LC0714_Network_cabinet_10,136786460476056,81717286502779,Workspace/LastCity/Fitout 3/Network cabinet 10,-15.0,57.0,13.14334
+LC0716_Workstation_08,109006620385719,81717286502779,Workspace/LastCity/Fitout 3/Workstation 08,18.0,54.53314,12.9791
+LC0718_Network_cabinet_07,136786460476056,81717286502779,Workspace/LastCity/Fitout 3/Network cabinet 07,-19.0,57.0,0.14333
+LC0720_Network_cabinet_14,136786460476056,81717286502779,Workspace/LastCity/Fitout 3/Network cabinet 14,-15.0,57.0,26.14334
+LC0722_Backup_transformer_1,115934897160360,81717286502779,Workspace/LastCity/Fitout 3/Backup transformer 1,-26.13759,56.52003,-33.65889
+LC0724_Backup_transformer_2,127684679836271,81717286502779,Workspace/LastCity/Fitout 3/Backup transformer 2,-20.73759,56.52003,-33.65889
+LC0726_Backup_transformer_3,96078048618515,81717286502779,Workspace/LastCity/Fitout 3/Backup transformer 3,-15.33759,56.52003,-33.65889
+LC0728_Damaged_compressor_01,90985789830219,81717286502779,Workspace/LastCity/Disorder/Damaged compressor 01,-12.11201,52.0,33.86393
+LC0729_Collapsed_cabinet_04,136855667749072,81717286502779,Workspace/LastCity/Disorder/Collapsed cabinet 04,25.0,35.64025,36.0
+LC0730_Collapsed_cabinet_03,133010634255558,81717286502779,Workspace/LastCity/Disorder/Collapsed cabinet 03,21.0,35.64025,36.0
+LC0731_Collapsed_cabinet_02,129673656000828,81717286502779,Workspace/LastCity/Disorder/Collapsed cabinet 02,17.0,35.64025,36.0
+LC0732_Collapsed_cabinet_01,88965380840966,81717286502779,Workspace/LastCity/Disorder/Collapsed cabinet 01,13.0,35.64025,36.0
+LC0733_Disorder,78459482515321,81717286502779,Workspace/LastCity/Disorder,0.0,26.016,0.0
+LC0735_Landing_pad,112153537134405,81717286502779,Workspace/LastCity/Extraction/Landing pad,0.0,66.1,6.0
+LC0737_Radio_mast_02,134905153775160,81717286502779,Workspace/LastCity/Extraction/Radio mast 02,38.0,82.0,35.0
+LC0739_Cooling_unit_03,76221875261715,81717286502779,Workspace/LastCity/Extraction/Cooling unit 03,-37.0,69.29,31.89625
+LC0740_Cooling_unit_04,119832578260757,81717286502779,Workspace/LastCity/Extraction/Cooling unit 04,27.0,69.29,31.89625
+LC0741_Radio_mast_01,134905153775160,81717286502779,Workspace/LastCity/Extraction/Radio mast 01,-38.0,82.0,35.0
+LC0743_Cooling_unit_02,76221875261715,81717286502779,Workspace/LastCity/Extraction/Cooling unit 02,-32.0,69.29,31.89625
+LC0744_Cooling_unit_05,119832578260757,81717286502779,Workspace/LastCity/Extraction/Cooling unit 05,32.0,69.29,31.89625
+LC0745_Cooling_unit_01,76221875261715,81717286502779,Workspace/LastCity/Extraction/Cooling unit 01,-27.0,69.29,31.89625
+LC0746_Cooling_unit_06,119832578260757,81717286502779,Workspace/LastCity/Extraction/Cooling unit 06,37.0,69.29,31.89625
+LC0747_Approach_strip,83040499231446,81717286502779,Workspace/LastCity/Extraction/Approach strip,-30.0,66.039,-22.0
+LC0748_Rooftop_duct,87794319327605,81717286502779,Workspace/LastCity/Extraction/Rooftop duct,-27.0,67.5275,38.0
+LC0749_Rooftop_duct,87794319327605,81717286502779,Workspace/LastCity/Extraction/Rooftop duct,-32.0,67.5275,38.0
+LC0750_Rooftop_duct,87794319327605,81717286502779,Workspace/LastCity/Extraction/Rooftop duct,-37.0,67.5275,38.0
+LC0751_Approach_strip,126471756503191,81717286502779,Workspace/LastCity/Extraction/Approach strip,30.0,66.039,-22.0
+LC0752_Rooftop_duct,87794319327605,81717286502779,Workspace/LastCity/Extraction/Rooftop duct,27.0,67.5275,38.0
+LC0753_Rooftop_duct,87794319327605,81717286502779,Workspace/LastCity/Extraction/Rooftop duct,32.0,67.5275,38.0
+LC0754_Rooftop_duct,87794319327605,81717286502779,Workspace/LastCity/Extraction/Rooftop duct,37.0,67.5275,38.0
+LC0755_Extraction,129203169233675,81717286502779,Workspace/LastCity/Extraction,0.0,67.5,0.0
+LC0756_Fuselage,72965237498574,81717286502779,Workspace/LastCity/Air rescue/Fuselage,0.0,72.5,8.55668
+LC0757_Rotor_transmission,110537306753499,81717286502779,Workspace/LastCity/Air rescue/Rotor transmission,0.0,78.0,7.0
+LC0758_Rescue_cabin_1,127378022838667,81717286502779,Workspace/LastCity/Air rescue/Rescue cabin 1,2.96442,71.92661,9.87544
+LC0760_Tail_assembly,110666063239890,81717286502779,Workspace/LastCity/Air rescue/Tail assembly,0.0,75.92874,-6.21748
+LC0762_Rescue_cabin_1,89554543272729,81717286502779,Workspace/LastCity/Air rescue/Rescue cabin -1,-2.96442,71.92661,9.87544
+LC0765_Landing_gear,104660337407716,81717286502779,Workspace/LastCity/Air rescue/Landing gear,-0.0,68.02776,8.0
+LC0766_F0,80715272810874,81717286502779,Workspace/LastCity/Danger/01 • Cable / F0,-9.97835,9.07867,7.53344
+LC0768_F0,112981504346556,81717286502779,Workspace/LastCity/Danger/02 • Debris / F0,36.0,15.51897,8.0
+LC0769_F1,112981504346556,81717286502779,Workspace/LastCity/Danger/03 • Debris / F1,10.0,31.51897,6.0
+LC0770_F2,116759342048458,81717286502779,Workspace/LastCity/Danger/04 • Gas / F2,-20.65092,41.5,6.518
+LC0772_F3,112144398845478,81717286502779,Workspace/LastCity/Danger/05 • Cable / F3,-35.97835,57.07866,4.53344
+LC0774_F3,82931059674017,81717286502779,Workspace/LastCity/Danger/06 • Fire / F3,18.0,51.22319,20.0
+LC0775_F2,97982478946424,81717286502779,Workspace/LastCity/Danger/07 • Door / F2,37.0,40.3025,-6.0
+LC0777_F1,97982478946424,81717286502779,Workspace/LastCity/Danger/08 • Door / F1,-37.0,24.3025,5.0
+LC0782_Suspended_ceiling,81156087815877,81717286502779,Workspace/LastCity/Interior finishes/RECEPTION/Suspended ceiling,0.0,16.8875,0.0
+LC0783_Service_riser_1,120042642486516,81717286502779,Workspace/LastCity/Interior finishes/RECEPTION/Service riser -1,-40.5,15.69625,0.0
+LC0784_Column_cladding,90574336660024,81717286502779,Workspace/LastCity/Interior finishes/RECEPTION/Column cladding,-31.0,4.2375,-17.0
+LC0786_Column_cladding,90574336660024,81717286502779,Workspace/LastCity/Interior finishes/RECEPTION/Column cladding,-31.0,4.2375,17.0
+LC0788_Broken_blinds_1_1,79407481294983,81717286502779,Workspace/LastCity/Interior finishes/RECEPTION/Broken blinds -1.1,-11.25,12.40857,41.28
+LC0789_Broken_blinds_1_2,126926549652256,81717286502779,Workspace/LastCity/Interior finishes/RECEPTION/Broken blinds -1.2,-24.25,13.3874,41.28
+LC0790_Broken_blinds_1_3,128402655373309,81717286502779,Workspace/LastCity/Interior finishes/RECEPTION/Broken blinds -1.3,-37.25,14.3472,41.28
+LC0791_Water_damaged_ceiling,71846243922968,81717286502779,Workspace/LastCity/Interior finishes/RECEPTION/Water damaged ceiling,-12.0,9.53775,-6.0
+LC0792_Water_damaged_ceiling,116376607243422,81717286502779,Workspace/LastCity/Interior finishes/RECEPTION/Water damaged ceiling,-20.0,9.53775,25.0
+LC0793_Scattered_reports,136826945298162,81717286502779,Workspace/LastCity/Interior finishes/RECEPTION/Scattered reports,-7.95233,2.018,-15.11139
+LC0794_Scattered_reports,134589569174001,81717286502779,Workspace/LastCity/Interior finishes/RECEPTION/Scattered reports,-8.85422,2.018,5.98702
+LC0795_Scattered_reports,140148514267422,81717286502779,Workspace/LastCity/Interior finishes/RECEPTION/Scattered reports,-8.92355,2.018,22.4948
+LC0797_Leaking_pipe,113827012935346,81717286502779,Workspace/LastCity/Interior finishes/RECEPTION/Leaking pipe,-35.0,16.04,12.0
+LC0798_Service_riser_1,74483435757764,81717286502779,Workspace/LastCity/Interior finishes/RECEPTION/Service riser 1,40.5,15.69625,0.0
+LC0799_Column_cladding,90574336660024,81717286502779,Workspace/LastCity/Interior finishes/RECEPTION/Column cladding,31.0,4.2375,-17.0
+LC0801_Column_cladding,90574336660024,81717286502779,Workspace/LastCity/Interior finishes/RECEPTION/Column cladding,31.0,4.2375,17.0
+LC0803_Broken_blinds_1_1,71589108648263,81717286502779,Workspace/LastCity/Interior finishes/RECEPTION/Broken blinds 1.1,11.25,13.6774,41.28
+LC0804_Broken_blinds_1_2,130272037062177,81717286502779,Workspace/LastCity/Interior finishes/RECEPTION/Broken blinds 1.2,24.25,12.40985,41.28
+LC0805_Broken_blinds_1_3,102272352244860,81717286502779,Workspace/LastCity/Interior finishes/RECEPTION/Broken blinds 1.3,37.25,12.40696,41.28
+LC0806_Water_damaged_ceiling,104666906427361,81717286502779,Workspace/LastCity/Interior finishes/RECEPTION/Water damaged ceiling,12.0,9.53775,-6.0
+LC0807_Water_damaged_ceiling,108979573881098,81717286502779,Workspace/LastCity/Interior finishes/RECEPTION/Water damaged ceiling,20.0,9.53775,25.0
+LC0808_Scattered_reports,130377369219852,81717286502779,Workspace/LastCity/Interior finishes/RECEPTION/Scattered reports,9.47203,2.018,-12.01209
+LC0809_Scattered_reports,105855730120247,81717286502779,Workspace/LastCity/Interior finishes/RECEPTION/Scattered reports,5.5062,2.018,8.16273
+LC0810_Scattered_reports,75015154778304,81717286502779,Workspace/LastCity/Interior finishes/RECEPTION/Scattered reports,8.4197,2.018,23.63614
+LC0812_Leaking_pipe,113827012935346,81717286502779,Workspace/LastCity/Interior finishes/RECEPTION/Leaking pipe,35.0,16.04,-12.0
+LC0813_Suspended_ceiling,81156087815877,81717286502779,Workspace/LastCity/Interior finishes/OFFICES/Suspended ceiling,0.0,32.8875,0.0
+LC0814_Service_riser_1,120042642486516,81717286502779,Workspace/LastCity/Interior finishes/OFFICES/Service riser -1,-40.5,31.69625,0.0
+LC0815_Column_cladding,90574336660024,81717286502779,Workspace/LastCity/Interior finishes/OFFICES/Column cladding,-31.0,20.2375,-17.0
+LC0817_Column_cladding,90574336660024,81717286502779,Workspace/LastCity/Interior finishes/OFFICES/Column cladding,-31.0,20.2375,17.0
+LC0819_Broken_blinds_1_1,82203141741540,81717286502779,Workspace/LastCity/Interior finishes/OFFICES/Broken blinds -1.1,-11.25,29.84632,41.28
+LC0820_Broken_blinds_1_2,83049963273359,81717286502779,Workspace/LastCity/Interior finishes/OFFICES/Broken blinds -1.2,-24.25,29.96868,41.28
+LC0821_Broken_blinds_1_3,76234723208881,81717286502779,Workspace/LastCity/Interior finishes/OFFICES/Broken blinds -1.3,-37.25,28.08235,41.28
+LC0822_Water_damaged_ceiling,84785294811831,81717286502779,Workspace/LastCity/Interior finishes/OFFICES/Water damaged ceiling,-12.0,25.53775,-6.0
+LC0823_Water_damaged_ceiling,73421726168708,81717286502779,Workspace/LastCity/Interior finishes/OFFICES/Water damaged ceiling,-20.0,25.53775,25.0
+LC0824_Scattered_reports,102368952672878,81717286502779,Workspace/LastCity/Interior finishes/OFFICES/Scattered reports,-6.33824,18.018,-16.49876
+LC0825_Scattered_reports,134127751530667,81717286502779,Workspace/LastCity/Interior finishes/OFFICES/Scattered reports,-7.85499,18.018,1.79245
+LC0826_Scattered_reports,75602875322632,81717286502779,Workspace/LastCity/Interior finishes/OFFICES/Scattered reports,-4.55266,18.018,26.58547
+LC0828_Leaking_pipe,113827012935346,81717286502779,Workspace/LastCity/Interior finishes/OFFICES/Leaking pipe,-35.0,32.04,12.0
+LC0829_Service_riser_1,74483435757764,81717286502779,Workspace/LastCity/Interior finishes/OFFICES/Service riser 1,40.5,31.69625,0.0
+LC0830_Column_cladding,90574336660024,81717286502779,Workspace/LastCity/Interior finishes/OFFICES/Column cladding,31.0,20.2375,-17.0
+LC0832_Column_cladding,90574336660024,81717286502779,Workspace/LastCity/Interior finishes/OFFICES/Column cladding,31.0,20.2375,17.0
+LC0834_Broken_blinds_1_1,129137118672803,81717286502779,Workspace/LastCity/Interior finishes/OFFICES/Broken blinds 1.1,11.25,29.3874,41.28
+LC0835_Broken_blinds_1_2,128741300445353,81717286502779,Workspace/LastCity/Interior finishes/OFFICES/Broken blinds 1.2,24.25,28.40696,41.28
+LC0836_Broken_blinds_1_3,94463231454789,81717286502779,Workspace/LastCity/Interior finishes/OFFICES/Broken blinds 1.3,37.25,27.75485,41.28
+LC0837_Water_damaged_ceiling,140399538235199,81717286502779,Workspace/LastCity/Interior finishes/OFFICES/Water damaged ceiling,12.0,25.53775,-6.0
+LC0838_Water_damaged_ceiling,108921465123379,81717286502779,Workspace/LastCity/Interior finishes/OFFICES/Water damaged ceiling,20.0,25.53775,25.0
+LC0839_Scattered_reports,130321326787303,81717286502779,Workspace/LastCity/Interior finishes/OFFICES/Scattered reports,6.04072,18.018,-13.44287
+LC0840_Scattered_reports,72680878566934,81717286502779,Workspace/LastCity/Interior finishes/OFFICES/Scattered reports,9.41302,18.018,5.96374
+LC0841_Scattered_reports,140102933043294,81717286502779,Workspace/LastCity/Interior finishes/OFFICES/Scattered reports,8.49015,18.018,21.98795
+LC0843_Leaking_pipe,113827012935346,81717286502779,Workspace/LastCity/Interior finishes/OFFICES/Leaking pipe,35.0,32.04,-12.0
+LC0844_Suspended_ceiling,81156087815877,81717286502779,Workspace/LastCity/Interior finishes/ARCHIVES/Suspended ceiling,0.0,48.8875,0.0
+LC0845_Service_riser_1,105815789058408,81717286502779,Workspace/LastCity/Interior finishes/ARCHIVES/Service riser -1,-40.5,47.69625,0.0
+LC0846_Column_cladding,90574336660024,81717286502779,Workspace/LastCity/Interior finishes/ARCHIVES/Column cladding,-31.0,36.2375,-17.0
+LC0848_Column_cladding,90574336660024,81717286502779,Workspace/LastCity/Interior finishes/ARCHIVES/Column cladding,-31.0,36.2375,17.0
+LC0850_Broken_blinds_1_1,72959990848850,81717286502779,Workspace/LastCity/Interior finishes/ARCHIVES/Broken blinds -1.1,-11.25,46.54867,41.28
+LC0851_Broken_blinds_1_2,86621359550649,81717286502779,Workspace/LastCity/Interior finishes/ARCHIVES/Broken blinds -1.2,-24.25,45.3874,41.28
+LC0852_Broken_blinds_1_3,130953402837165,81717286502779,Workspace/LastCity/Interior finishes/ARCHIVES/Broken blinds -1.3,-37.25,45.84632,41.28
+LC0853_Water_damaged_ceiling,98692972635000,81717286502779,Workspace/LastCity/Interior finishes/ARCHIVES/Water damaged ceiling,-12.0,41.53775,-6.0
+LC0854_Water_damaged_ceiling,96312446728749,81717286502779,Workspace/LastCity/Interior finishes/ARCHIVES/Water damaged ceiling,-20.0,41.53775,25.0
+LC0855_Scattered_reports,90719765784346,81717286502779,Workspace/LastCity/Interior finishes/ARCHIVES/Scattered reports,-7.49982,34.018,-11.49245
+LC0856_Scattered_reports,137533495078569,81717286502779,Workspace/LastCity/Interior finishes/ARCHIVES/Scattered reports,-4.06399,34.018,7.99814
+LC0857_Scattered_reports,105930112523443,81717286502779,Workspace/LastCity/Interior finishes/ARCHIVES/Scattered reports,-4.99373,34.018,20.03772
+LC0859_Leaking_pipe,113827012935346,81717286502779,Workspace/LastCity/Interior finishes/ARCHIVES/Leaking pipe,-35.0,48.04,12.0
+LC0860_Service_riser_1,123248146971454,81717286502779,Workspace/LastCity/Interior finishes/ARCHIVES/Service riser 1,40.5,47.69625,0.0
+LC0861_Column_cladding,90574336660024,81717286502779,Workspace/LastCity/Interior finishes/ARCHIVES/Column cladding,31.0,36.2375,-17.0
+LC0863_Column_cladding,90574336660024,81717286502779,Workspace/LastCity/Interior finishes/ARCHIVES/Column cladding,31.0,36.2375,17.0
+LC0865_Broken_blinds_1_1,83982635680496,81717286502779,Workspace/LastCity/Interior finishes/ARCHIVES/Broken blinds 1.1,11.25,45.84632,41.28
+LC0866_Broken_blinds_1_2,89642939206095,81717286502779,Workspace/LastCity/Interior finishes/ARCHIVES/Broken blinds 1.2,24.25,44.73513,41.28
+LC0867_Broken_blinds_1_3,120056376515113,81717286502779,Workspace/LastCity/Interior finishes/ARCHIVES/Broken blinds 1.3,37.25,43.75264,41.28
+LC0868_Water_damaged_ceiling,135137886392912,81717286502779,Workspace/LastCity/Interior finishes/ARCHIVES/Water damaged ceiling,12.0,41.53775,-6.0
+LC0869_Water_damaged_ceiling,75206855252061,81717286502779,Workspace/LastCity/Interior finishes/ARCHIVES/Water damaged ceiling,20.0,41.53775,25.0
+LC0870_Scattered_reports,94192605310840,81717286502779,Workspace/LastCity/Interior finishes/ARCHIVES/Scattered reports,4.51283,34.018,-16.51843
+LC0871_Scattered_reports,79884999045681,81717286502779,Workspace/LastCity/Interior finishes/ARCHIVES/Scattered reports,5.63188,34.018,0.4553
+LC0872_Scattered_reports,126627267423237,81717286502779,Workspace/LastCity/Interior finishes/ARCHIVES/Scattered reports,4.53844,34.018,26.06287
+LC0874_Leaking_pipe,113827012935346,81717286502779,Workspace/LastCity/Interior finishes/ARCHIVES/Leaking pipe,35.0,48.04,-12.0
+LC0875_Suspended_ceiling,81156087815877,81717286502779,Workspace/LastCity/Interior finishes/SYSTEMS LAB/Suspended ceiling,0.0,64.8875,0.0
+LC0876_Service_riser_1,105815789058408,81717286502779,Workspace/LastCity/Interior finishes/SYSTEMS LAB/Service riser -1,-40.5,63.69625,0.0
+LC0877_Column_cladding,90574336660024,81717286502779,Workspace/LastCity/Interior finishes/SYSTEMS LAB/Column cladding,-31.0,52.2375,-17.0
+LC0879_Column_cladding,90574336660024,81717286502779,Workspace/LastCity/Interior finishes/SYSTEMS LAB/Column cladding,-31.0,52.2375,17.0
+LC0881_Broken_blinds_1_1,91315739336658,81717286502779,Workspace/LastCity/Interior finishes/SYSTEMS LAB/Broken blinds -1.1,-11.25,61.06264,41.28
+LC0882_Broken_blinds_1_2,95427478616437,81717286502779,Workspace/LastCity/Interior finishes/SYSTEMS LAB/Broken blinds -1.2,-24.25,61.06196,41.28
+LC0883_Broken_blinds_1_3,93496297272971,81717286502779,Workspace/LastCity/Interior finishes/SYSTEMS LAB/Broken blinds -1.3,-37.25,61.06357,41.28
+LC0884_Water_damaged_ceiling,101261513100563,81717286502779,Workspace/LastCity/Interior finishes/SYSTEMS LAB/Water damaged ceiling,-12.0,57.53775,-6.0
+LC0885_Water_damaged_ceiling,124053176869309,81717286502779,Workspace/LastCity/Interior finishes/SYSTEMS LAB/Water damaged ceiling,-20.0,57.53775,25.0
+LC0886_Scattered_reports,80342061631516,81717286502779,Workspace/LastCity/Interior finishes/SYSTEMS LAB/Scattered reports,-9.62739,50.018,-12.44293
+LC0887_Scattered_reports,100507511286941,81717286502779,Workspace/LastCity/Interior finishes/SYSTEMS LAB/Scattered reports,-9.91833,50.018,5.99688
+LC0888_Scattered_reports,80972234363865,81717286502779,Workspace/LastCity/Interior finishes/SYSTEMS LAB/Scattered reports,-4.48639,50.018,22.02648
+LC0890_Leaking_pipe,113827012935346,81717286502779,Workspace/LastCity/Interior finishes/SYSTEMS LAB/Leaking pipe,-35.0,64.04,12.0
+LC0891_Service_riser_1,123248146971454,81717286502779,Workspace/LastCity/Interior finishes/SYSTEMS LAB/Service riser 1,40.5,63.69625,0.0
+LC0892_Column_cladding,90574336660024,81717286502779,Workspace/LastCity/Interior finishes/SYSTEMS LAB/Column cladding,31.0,52.2375,-17.0
+LC0894_Column_cladding,90574336660024,81717286502779,Workspace/LastCity/Interior finishes/SYSTEMS LAB/Column cladding,31.0,52.2375,17.0
+LC0896_Broken_blinds_1_1,102272352244860,81717286502779,Workspace/LastCity/Interior finishes/SYSTEMS LAB/Broken blinds 1.1,11.25,60.40696,41.28
+LC0897_Broken_blinds_1_2,108669247453908,81717286502779,Workspace/LastCity/Interior finishes/SYSTEMS LAB/Broken blinds 1.2,24.25,61.9674,41.28
+LC0898_Broken_blinds_1_3,83249893028475,81717286502779,Workspace/LastCity/Interior finishes/SYSTEMS LAB/Broken blinds 1.3,37.25,61.3458,41.28
+LC0899_Water_damaged_ceiling,82821249215875,81717286502779,Workspace/LastCity/Interior finishes/SYSTEMS LAB/Water damaged ceiling,12.0,57.53775,-6.0
+LC0900_Water_damaged_ceiling,110909132708960,81717286502779,Workspace/LastCity/Interior finishes/SYSTEMS LAB/Water damaged ceiling,20.0,57.53775,25.0
+LC0901_Scattered_reports,115719809668411,81717286502779,Workspace/LastCity/Interior finishes/SYSTEMS LAB/Scattered reports,8.07996,50.018,-11.67324
+LC0902_Scattered_reports,92163741156311,81717286502779,Workspace/LastCity/Interior finishes/SYSTEMS LAB/Scattered reports,11.97897,50.018,8.39198
+LC0903_Scattered_reports,138769286805529,81717286502779,Workspace/LastCity/Interior finishes/SYSTEMS LAB/Scattered reports,8.96728,50.018,24.83616
+LC0905_Leaking_pipe,113827012935346,81717286502779,Workspace/LastCity/Interior finishes/SYSTEMS LAB/Leaking pipe,35.0,64.04,-12.0
+LC0906_Fluorescent_housing_1,128723676130728,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 1,-50.0,16.10375,-28.0
+LC0907_Fluorescent_housing_3,94402029118512,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 3,-51.4,20.825,0.0
+LC0908_Fluorescent_housing_4,128723676130728,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 4,-50.0,16.10375,28.0
+LC0909_Fluorescent_housing_6,128723676130728,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 6,-30.0,16.10375,-28.0
+LC0910_Fluorescent_housing_8,128723676130728,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 8,-30.0,16.10375,0.0
+LC0911_Fluorescent_housing_10,128723676130728,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 10,-30.0,16.10375,28.0
+LC0912_Fluorescent_housing_12,128723676130728,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 12,0.0,16.10375,-28.0
+LC0913_Fluorescent_housing_14,128723676130728,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 14,0.0,16.10375,0.0
+LC0914_Fluorescent_housing_16,128723676130728,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 16,0.0,16.10375,28.0
+LC0915_Fluorescent_housing_18,128723676130728,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 18,30.0,16.10375,-28.0
+LC0916_Fluorescent_housing_20,128723676130728,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 20,30.0,16.10375,0.0
+LC0917_Fluorescent_housing_22,128723676130728,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 22,30.0,16.10375,28.0
+LC0918_Fluorescent_housing_24,128723676130728,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 24,50.0,16.10375,-28.0
+LC0919_Fluorescent_housing_26,72698486290729,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 26,51.4,20.825,0.0
+LC0920_Fluorescent_housing_27,128723676130728,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 27,50.0,16.10375,28.0
+LC0921_Fluorescent_housing_29,113478414839768,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 29,-50.0,32.10375,-28.0
+LC0922_Fluorescent_housing_31,94402029118512,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 31,-51.4,36.825,0.0
+LC0923_Fluorescent_housing_32,113478414839768,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 32,-50.0,32.10375,28.0
+LC0924_Fluorescent_housing_34,113478414839768,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 34,-30.0,32.10375,-28.0
+LC0925_Fluorescent_housing_36,113478414839768,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 36,-30.0,32.10375,0.0
+LC0926_Fluorescent_housing_38,113478414839768,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 38,-30.0,32.10375,28.0
+LC0927_Fluorescent_housing_40,113478414839768,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 40,0.0,32.10375,-28.0
+LC0928_Fluorescent_housing_42,113478414839768,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 42,0.0,32.10375,0.0
+LC0929_Fluorescent_housing_44,113478414839768,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 44,0.0,32.10375,28.0
+LC0930_Fluorescent_housing_46,113478414839768,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 46,30.0,32.10375,-28.0
+LC0931_Fluorescent_housing_48,113478414839768,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 48,30.0,32.10375,0.0
+LC0932_Fluorescent_housing_50,113478414839768,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 50,30.0,32.10375,28.0
+LC0933_Fluorescent_housing_52,113478414839768,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 52,50.0,32.10375,-28.0
+LC0934_Fluorescent_housing_54,72698486290729,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 54,51.4,36.825,0.0
+LC0935_Fluorescent_housing_55,113478414839768,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 55,50.0,32.10375,28.0
+LC0936_Fluorescent_housing_57,118951875055861,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 57,-50.0,48.10375,-28.0
+LC0937_Fluorescent_housing_59,94402029118512,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 59,-51.4,52.825,0.0
+LC0938_Fluorescent_housing_60,118951875055861,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 60,-50.0,48.10375,28.0
+LC0939_Fluorescent_housing_62,118951875055861,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 62,-30.0,48.10375,-28.0
+LC0940_Fluorescent_housing_64,118951875055861,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 64,-30.0,48.10375,0.0
+LC0941_Fluorescent_housing_66,118951875055861,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 66,-30.0,48.10375,28.0
+LC0942_Fluorescent_housing_68,118951875055861,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 68,0.0,48.10375,-28.0
+LC0943_Fluorescent_housing_70,118951875055861,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 70,0.0,48.10375,0.0
+LC0944_Fluorescent_housing_72,118951875055861,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 72,0.0,48.10375,28.0
+LC0945_Fluorescent_housing_74,118951875055861,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 74,30.0,48.10375,-28.0
+LC0946_Fluorescent_housing_76,118951875055861,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 76,30.0,48.10375,0.0
+LC0947_Fluorescent_housing_78,118951875055861,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 78,30.0,48.10375,28.0
+LC0948_Fluorescent_housing_80,118951875055861,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 80,50.0,48.10375,-28.0
+LC0949_Fluorescent_housing_82,72698486290729,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 82,51.4,52.825,0.0
+LC0950_Fluorescent_housing_83,118951875055861,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 83,50.0,48.10375,28.0
+LC0951_Fluorescent_housing_85,71262285497415,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 85,-50.0,64.10374,-28.0
+LC0952_Fluorescent_housing_87,94402029118512,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 87,-51.4,68.825,0.0
+LC0953_Fluorescent_housing_88,71262285497415,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 88,-50.0,64.10374,28.0
+LC0954_Fluorescent_housing_90,71262285497415,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 90,-30.0,64.10374,-28.0
+LC0955_Fluorescent_housing_92,71262285497415,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 92,-30.0,64.10374,0.0
+LC0956_Fluorescent_housing_94,71262285497415,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 94,-30.0,64.10374,28.0
+LC0957_Fluorescent_housing_96,71262285497415,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 96,0.0,64.10374,-28.0
+LC0958_Fluorescent_housing_98,71262285497415,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 98,0.0,64.10374,0.0
+LC0959_Fluorescent_housing_100,71262285497415,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 100,0.0,64.10374,28.0
+LC0960_Fluorescent_housing_102,71262285497415,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 102,30.0,64.10374,-28.0
+LC0961_Fluorescent_housing_104,71262285497415,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 104,30.0,64.10374,0.0
+LC0962_Fluorescent_housing_106,71262285497415,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 106,30.0,64.10374,28.0
+LC0963_Fluorescent_housing_108,71262285497415,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 108,50.0,64.10374,-28.0
+LC0964_Fluorescent_housing_110,72698486290729,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 110,51.4,68.825,0.0
+LC0965_Fluorescent_housing_111,71262285497415,81717286502779,Workspace/LastCity/Fixtures/Fluorescent housing 111,50.0,64.10374,28.0
+LC0967_Battery_luminaire,107698725458112,81717286502779,Workspace/LastCity/Fixtures/Battery luminaire,-52.0,14.54375,-25.0
+LC0969_Battery_luminaire,107698725458112,81717286502779,Workspace/LastCity/Fixtures/Battery luminaire,52.0,14.54375,-25.0
+LC0971_Suspended_task_light,115923370936843,81717286502779,Workspace/LastCity/Fixtures/Suspended task light,0.0,15.0,7.0
+LC0973_Battery_luminaire,117758812631306,81717286502779,Workspace/LastCity/Fixtures/Battery luminaire,-52.0,30.54375,-25.0
+LC0975_Battery_luminaire,117758812631306,81717286502779,Workspace/LastCity/Fixtures/Battery luminaire,52.0,30.54375,-25.0
+LC0977_Suspended_task_light,115923370936843,81717286502779,Workspace/LastCity/Fixtures/Suspended task light,0.0,31.0,7.0
+LC0979_Battery_luminaire,99122163555040,81717286502779,Workspace/LastCity/Fixtures/Battery luminaire,-52.0,46.54375,-25.0
+LC0981_Battery_luminaire,99122163555040,81717286502779,Workspace/LastCity/Fixtures/Battery luminaire,52.0,46.54375,-25.0
+LC0983_Suspended_task_light,115923370936843,81717286502779,Workspace/LastCity/Fixtures/Suspended task light,0.0,47.0,7.0
+LC0985_Battery_luminaire,99122163555040,81717286502779,Workspace/LastCity/Fixtures/Battery luminaire,-52.0,62.54375,-25.0
+LC0987_Battery_luminaire,99122163555040,81717286502779,Workspace/LastCity/Fixtures/Battery luminaire,52.0,62.54375,-25.0
+LC0989_Suspended_task_light,115923370936843,81717286502779,Workspace/LastCity/Fixtures/Suspended task light,0.0,63.0,7.0
+LC0990_Station_0W,83009074341807,81717286502779,Workspace/LastCity/Supplies/Station 0W,-46.0,3.6365,30.0
+LC0993_Battery,127047345085753,81717286502779,Workspace/LastCity/Supplies/Station 0W/Battery,-46.0,6.62,30.0
+LC0994_Station_0E,83009074341807,81717286502779,Workspace/LastCity/Supplies/Station 0E,46.0,3.6365,30.0
+LC0997_Battery,127047345085753,81717286502779,Workspace/LastCity/Supplies/Station 0E/Battery,46.0,6.62,30.0
+LC0998_Station_1W,83009074341807,81717286502779,Workspace/LastCity/Supplies/Station 1W,-46.0,19.6365,30.0
+LC1001_Battery,127047345085753,81717286502779,Workspace/LastCity/Supplies/Station 1W/Battery,-46.0,22.62,30.0
+LC1002_Station_1E,83009074341807,81717286502779,Workspace/LastCity/Supplies/Station 1E,46.0,19.6365,30.0
+LC1005_Battery,127047345085753,81717286502779,Workspace/LastCity/Supplies/Station 1E/Battery,46.0,22.62,30.0
+LC1006_Station_2W,83009074341807,81717286502779,Workspace/LastCity/Supplies/Station 2W,-46.0,35.6365,30.0
+LC1009_Battery,127047345085753,81717286502779,Workspace/LastCity/Supplies/Station 2W/Battery,-46.0,38.62,30.0
+LC1010_Station_2E,83009074341807,81717286502779,Workspace/LastCity/Supplies/Station 2E,46.0,35.6365,30.0
+LC1013_Battery,127047345085753,81717286502779,Workspace/LastCity/Supplies/Station 2E/Battery,46.0,38.62,30.0
+LC1014_Station_3W,83009074341807,81717286502779,Workspace/LastCity/Supplies/Station 3W,-46.0,51.6365,30.0
+LC1017_Battery,127047345085753,81717286502779,Workspace/LastCity/Supplies/Station 3W/Battery,-46.0,54.62,30.0
+LC1018_Station_3E,83009074341807,81717286502779,Workspace/LastCity/Supplies/Station 3E,46.0,51.6365,30.0
+LC1021_Battery,127047345085753,81717286502779,Workspace/LastCity/Supplies/Station 3E/Battery,46.0,54.62,30.0
+LC1022_Office_block_1,88360101925636,81717286502779,Workspace/Night skyline/Office block 1,-312.0,-7.5,-283.0
+LC1024_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 1/Rooftop telecoms,-312.0,84.0,-283.0
+LC1026_Office_block_52,95170669223496,81717286502779,Workspace/Night skyline/Office block 52,152.0,-6.0,150.0
+LC1028_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 52/Rooftop telecoms,152.0,87.0,150.0
+LC1030_Office_block_63,110698626442019,81717286502779,Workspace/Night skyline/Office block 63,238.0,10.5,291.0
+LC1032_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 63/Rooftop telecoms,238.0,120.0,291.0
+LC1034_Office_block_71,71918535278231,81717286502779,Workspace/Night skyline/Office block 71,319.0,-13.5,218.0
+LC1036_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 71/Rooftop telecoms,319.0,72.0,218.0
+LC1038_Office_block_43,134751494552709,81717286502779,Workspace/Night skyline/Office block 43,81.0,-4.0,151.0
+LC1040_Office_block_7,71918535278231,81717286502779,Workspace/Night skyline/Office block 7,-308.0,-13.5,146.0
+LC1042_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 7/Rooftop telecoms,-308.0,72.0,146.0
+LC1044_Office_block_18,124284014019026,81717286502779,Workspace/Night skyline/Office block 18,-240.0,-3.5,290.0
+LC1046_Office_block_26,101324657559494,81717286502779,Workspace/Night skyline/Office block 26,-158.0,40.0,216.0
+LC1048_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 26/Rooftop telecoms,-158.0,179.0,216.0
+LC1050_Office_block_10,106927471467300,81717286502779,Workspace/Night skyline/Office block 10,-226.0,10.5,-292.0
+LC1052_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 10/Rooftop telecoms,-226.0,120.0,-292.0
+LC1054_Office_block_58,134906309407286,81717286502779,Workspace/Night skyline/Office block 58,237.0,47.0,-81.0
+LC1056_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 58/Rooftop telecoms,237.0,193.0,-81.0
+LC1058_Office_block_27,116506855917849,81717286502779,Workspace/Night skyline/Office block 27,-146.0,5.0,298.0
+LC1060_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 27/Rooftop telecoms,-146.0,109.0,298.0
+LC1062_Office_block_31,79576014344090,81717286502779,Workspace/Night skyline/Office block 31,-68.0,34.5,153.0
+LC1064_Office_block_24,121436957120310,81717286502779,Workspace/Night skyline/Office block 24,-159.0,-0.5,66.0
+LC1066_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 24/Rooftop telecoms,-159.0,98.0,66.0
+LC1068_Office_block_46,109391029865263,81717286502779,Workspace/Night skyline/Office block 46,147.0,-7.0,-289.0
+LC1070_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 46/Rooftop telecoms,147.0,85.0,-289.0
+LC1072_Office_block_47,126913992483723,81717286502779,Workspace/Night skyline/Office block 47,157.0,-5.0,-213.0
+LC1074_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 47/Rooftop telecoms,157.0,89.0,-213.0
+LC1076_Office_block_2,134655573704167,81717286502779,Workspace/Night skyline/Office block 2,-307.0,52.0,-213.0
+LC1078_Office_block_15,84890245588461,81717286502779,Workspace/Night skyline/Office block 15,-228.0,38.5,78.0
+LC1080_Office_block_40,86301756566115,81717286502779,Workspace/Night skyline/Office block 40,81.0,30.5,-300.0
+LC1082_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 40/Rooftop telecoms,81.0,160.0,-300.0
+LC1084_Office_block_61,100808452409370,81717286502779,Workspace/Night skyline/Office block 61,231.0,53.5,153.0
+LC1086_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 61/Rooftop telecoms,231.0,206.0,153.0
+LC1088_Office_block_8,115794534306447,81717286502779,Workspace/Night skyline/Office block 8,-317.0,39.0,209.0
+LC1090_Office_block_65,77490160398420,81717286502779,Workspace/Night skyline/Office block 65,304.0,-2.5,-221.0
+LC1092_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 65/Rooftop telecoms,304.0,94.0,-221.0
+LC1094_Office_block_68,85915736188473,81717286502779,Workspace/Night skyline/Office block 68,320.0,46.5,-2.0
+LC1096_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 68/Rooftop telecoms,320.0,192.0,-2.0
+LC1098_Office_block_21,102404657440364,81717286502779,Workspace/Night skyline/Office block 21,-156.0,29.5,-137.0
+LC1100_Office_block_48,72538699027812,81717286502779,Workspace/Night skyline/Office block 48,161.0,6.0,-143.0
+LC1102_Office_block_50,131363660615484,81717286502779,Workspace/Night skyline/Office block 50,150.0,-14.5,0.0
+LC1104_Office_block_49,140527473471715,81717286502779,Workspace/Night skyline/Office block 49,165.0,18.5,-79.0
+LC1106_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 49/Rooftop telecoms,165.0,136.0,-79.0
+LC1108_Office_block_45,113785559516712,81717286502779,Workspace/Night skyline/Office block 45,72.0,49.5,302.0
+LC1110_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 45/Rooftop telecoms,72.0,198.0,302.0
+LC1112_Office_block_13,117677385948239,81717286502779,Workspace/Night skyline/Office block 13,-232.0,48.5,-64.0
+LC1114_Office_block_59,98851829838803,81717286502779,Workspace/Night skyline/Office block 59,226.0,22.0,3.0
+LC1116_Office_block_23,120837026011100,81717286502779,Workspace/Night skyline/Office block 23,-159.0,33.0,-6.0
+LC1118_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 23/Rooftop telecoms,-159.0,165.0,-6.0
+LC1120_Office_block_5,118318842925048,81717286502779,Workspace/Night skyline/Office block 5,-315.0,33.5,-9.0
+LC1122_Office_block_17,92719303476496,81717286502779,Workspace/Night skyline/Office block 17,-234.0,37.0,223.0
+LC1124_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 17/Rooftop telecoms,-234.0,173.0,223.0
+LC1126_Office_block_11,83641245658914,81717286502779,Workspace/Night skyline/Office block 11,-230.0,6.5,-227.0
+LC1128_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 11/Rooftop telecoms,-230.0,112.0,-227.0
+LC1130_Office_block_55,80910073404331,81717286502779,Workspace/Night skyline/Office block 55,232.0,26.5,-283.0
+LC1132_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 55/Rooftop telecoms,232.0,152.0,-283.0
+LC1134_Office_block_19,83641245658914,81717286502779,Workspace/Night skyline/Office block 19,-156.0,6.5,-302.0
+LC1136_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 19/Rooftop telecoms,-156.0,112.0,-302.0
+LC1138_Office_block_54,104985207110174,81717286502779,Workspace/Night skyline/Office block 54,164.0,50.5,292.0
+LC1140_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 54/Rooftop telecoms,164.0,200.0,292.0
+LC1142_Office_block_36,140312322592442,81717286502779,Workspace/Night skyline/Office block 36,-6.0,12.0,-146.0
+LC1144_Office_block_53,104645485454306,81717286502779,Workspace/Night skyline/Office block 53,146.0,46.0,223.0
+LC1146_Office_block_70,87971854905156,81717286502779,Workspace/Night skyline/Office block 70,302.0,61.0,143.0
+LC1148_Office_block_67,128387697580977,81717286502779,Workspace/Night skyline/Office block 67,316.0,-1.0,-68.0
+LC1150_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 67/Rooftop telecoms,316.0,97.0,-68.0
+LC1152_Office_block_30,84390638735523,81717286502779,Workspace/Night skyline/Office block 30,-68.0,47.5,-136.0
+LC1154_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 30/Rooftop telecoms,-68.0,194.0,-136.0
+LC1156_Office_block_41,97631757715109,81717286502779,Workspace/Night skyline/Office block 41,68.0,40.5,-216.0
+LC1158_Office_block_62,134326238108398,81717286502779,Workspace/Night skyline/Office block 62,225.0,43.0,213.0
+LC1160_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 62/Rooftop telecoms,225.0,185.0,213.0
+LC1162_Office_block_34,122893286568420,81717286502779,Workspace/Night skyline/Office block 34,10.0,37.0,-287.0
+LC1164_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 34/Rooftop telecoms,10.0,173.0,-287.0
+LC1166_Office_block_44,103323634915789,81717286502779,Workspace/Night skyline/Office block 44,68.0,-4.0,225.0
+LC1168_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 44/Rooftop telecoms,68.0,91.0,225.0
+LC1170_Office_block_64,135017490658986,81717286502779,Workspace/Night skyline/Office block 64,316.0,13.0,-285.0
+LC1172_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 64/Rooftop telecoms,316.0,125.0,-285.0
+LC1174_Office_block_3,102407580715051,81717286502779,Workspace/Night skyline/Office block 3,-316.0,18.0,-137.0
+LC1176_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 3/Rooftop telecoms,-316.0,135.0,-137.0
+LC1178_Office_block_33,76023205862005,81717286502779,Workspace/Night skyline/Office block 33,-79.0,14.5,296.0
+LC1180_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 33/Rooftop telecoms,-79.0,128.0,296.0
+LC1182_Office_block_56,116712037256247,81717286502779,Workspace/Night skyline/Office block 56,234.0,35.0,-228.0
+LC1184_Office_block_9,84385561101649,81717286502779,Workspace/Night skyline/Office block 9,-304.0,28.5,296.0
+LC1186_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 9/Rooftop telecoms,-304.0,156.0,296.0
+LC1188_Office_block_25,103851610432033,81717286502779,Workspace/Night skyline/Office block 25,-157.0,-17.0,149.0
+LC1190_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 25/Rooftop telecoms,-157.0,65.0,149.0
+LC1192_Office_block_39,138874226969588,81717286502779,Workspace/Night skyline/Office block 39,2.0,-2.0,289.0
+LC1194_Office_block_51,80811943944644,81717286502779,Workspace/Night skyline/Office block 51,164.0,2.5,70.0
+LC1196_Office_block_42,130336477734141,81717286502779,Workspace/Night skyline/Office block 42,78.0,46.0,-152.0
+LC1198_Office_block_32,126218269014999,81717286502779,Workspace/Night skyline/Office block 32,-68.0,20.0,220.0
+LC1200_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 32/Rooftop telecoms,-68.0,139.0,220.0
+LC1202_Office_block_12,137596465319911,81717286502779,Workspace/Night skyline/Office block 12,-234.0,53.0,-152.0
+LC1204_Office_block_6,101765472751326,81717286502779,Workspace/Night skyline/Office block 6,-313.0,0.5,66.0
+LC1206_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 6/Rooftop telecoms,-313.0,100.0,66.0
+LC1208_Office_block_69,126215559598297,81717286502779,Workspace/Night skyline/Office block 69,311.0,0.0,79.0
+LC1210_Office_block_16,78981220594676,81717286502779,Workspace/Night skyline/Office block 16,-224.0,42.0,147.0
+LC1212_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 16/Rooftop telecoms,-224.0,183.0,147.0
+LC1214_Office_block_28,80910073404331,81717286502779,Workspace/Night skyline/Office block 28,-88.0,26.5,-300.0
+LC1216_Office_block_72,73203263566241,81717286502779,Workspace/Night skyline/Office block 72,302.0,-14.0,298.0
+LC1218_Office_block_35,114174113954907,81717286502779,Workspace/Night skyline/Office block 35,-2.0,43.5,-229.0
+LC1220_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 35/Rooftop telecoms,-2.0,186.0,-229.0
+LC1222_Office_block_60,110114150232638,81717286502779,Workspace/Night skyline/Office block 60,228.0,37.5,74.0
+LC1224_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 60/Rooftop telecoms,228.0,174.0,74.0
+LC1226_Office_block_29,109016773695844,81717286502779,Workspace/Night skyline/Office block 29,-69.0,54.0,-213.0
+LC1228_Office_block_57,83318340394073,81717286502779,Workspace/Night skyline/Office block 57,228.0,53.0,-152.0
+LC1230_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 57/Rooftop telecoms,228.0,205.0,-152.0
+LC1232_Office_block_20,106969417160935,81717286502779,Workspace/Night skyline/Office block 20,-147.0,-12.5,-214.0
+LC1234_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 20/Rooftop telecoms,-147.0,74.0,-214.0
+LC1236_Office_block_22,99372731929075,81717286502779,Workspace/Night skyline/Office block 22,-162.0,-1.5,-64.0
+LC1238_Office_block_4,75308772404399,81717286502779,Workspace/Night skyline/Office block 4,-302.0,61.5,-66.0
+LC1240_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 4/Rooftop telecoms,-302.0,222.0,-66.0
+LC1242_Office_block_14,73203263566241,81717286502779,Workspace/Night skyline/Office block 14,-233.0,-14.0,5.0
+LC1244_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 14/Rooftop telecoms,-233.0,71.0,5.0
+LC1246_Office_block_38,99921946013231,81717286502779,Workspace/Night skyline/Office block 38,9.0,-11.5,224.0
+LC1248_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 38/Rooftop telecoms,9.0,76.0,224.0
+LC1250_Office_block_66,79774858797885,81717286502779,Workspace/Night skyline/Office block 66,307.0,31.5,-148.0
+LC1252_Rooftop_telecoms,86255542406332,81717286502779,Workspace/Night skyline/Office block 66/Rooftop telecoms,307.0,162.0,-148.0
+LC1254_Office_block_37,90406220595633,81717286502779,Workspace/Night skyline/Office block 37,-8.0,-7.0,140.0
+LC1256_Torch,135381089906517,81717286502779,ReplicatedStorage/Blackout/Gear/Torch,0.0,0.0,-0.065
+LC1259_Fuse,117478734971258,81717286502779,ReplicatedStorage/Blackout/Gear/Fuse,0.0,0.0,0.0
+LC1260_Left,107486888094335,81717286502779,ReplicatedStorage/Blackout/Gear/Left,-0.36822,-0.39088,0.55555
+LC1261_Right,120333313429720,81717286502779,ReplicatedStorage/Blackout/Gear/Right,0.36822,-0.39088,0.55555
