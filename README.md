@@ -47,3 +47,9 @@ Restoring power raises the roof shutters, activates the landing lights and spins
 From the tests folder in the source archive, run `npm install` and `npm test` using Node.js. These tests compile the Luau sources and exercise gameplay with simulated Roblox objects and timers. Studio is still needed to check the actual camera, rendering, input, physics, network replication and audio.
 
 For a multiplayer Studio test, have two players start searching the same drawer, cancel one search and finish the other. Check the carrier disconnect drop, then install all three fuses. Verify both roof doors, evacuation with less than 90 seconds left, spectator switching and the final participant lists.
+
+## Studio playtest
+
+The panel accepts an interaction on its sign or any of the three sockets. The carried fuse determines which slot fills. The opening now lights the panel locally. Qualifying switches to a moving view of the helipad.
+
+Solo Studio checks covered searches, all three installs, taking and inserting a cell, walking the west staircase, entering extraction, reset, immunity and timeout. The tests used temporary positioning between objectives and a shortened deadline for timeout. Multiplayer and mobile checks remain simulated.
