@@ -1,0 +1,5 @@
+*.rbxl.lock
+logs/
+__pycache__/
+*.rbxlx
+*.tmp
