@@ -1,0 +1,39 @@
+{
+  "edit": {
+    "meshIDs": 323,
+    "unanchored": 0,
+    "streaming": true,
+    "overlaps": [],
+    "unloaded": 0,
+    "tags": {
+      "Fuse": 3,
+      "Hazard": 14,
+      "StairAccess": 5,
+      "Searchable": 64,
+      "Extraction": 1,
+      "LobbySlot": 30,
+      "FusePanel": 1,
+      "DoorLeaf": 23,
+      "Door": 23
+    },
+    "meshparts": 2540,
+    "textures": 26
+  },
+  "routes": "42 tested, failures 0 ",
+  "walk": {
+    "failed": [],
+    "mode": "LockFirstPerson",
+    "passed": 19,
+    "final": "1.7641401290893555, 67.79998016357422, -0.005498043727129698"
+  },
+  "fullWalk": {
+    "failed": [],
+    "mode": "LockFirstPerson",
+    "passed": 46,
+    "final": "1.4476619958877563, 67.79998016357422, -0.004888087976723909"
+  },
+  "roofClient": {
+    "triangles": 55884,
+    "drawCalls": 74
+  }
+}
